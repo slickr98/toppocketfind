@@ -744,13 +744,60 @@
       "faceValueCadPerCoin": 1,
       "grade": null,
       "includes": "One unopened 1985 National Parks Centennial silver dollar with its original sleeve.",
-      "images": [],
+      "images": [
+        {
+          "src": "assets/product-010/01-national-parks-reverse-photobox-20261203.png",
+          "thumbnail": "assets/product-010/01-national-parks-reverse-photobox-20261203.png",
+          "alt": "National Parks Centennial design",
+          "sourceWidth": 400,
+          "sourceHeight": 400,
+          "viewBox": [
+            0,
+            0,
+            400,
+            400
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        },
+        {
+          "src": "assets/product-010/02-elizabeth-portrait-photobox-20261203.png",
+          "thumbnail": "assets/product-010/02-elizabeth-portrait-photobox-20261203.png",
+          "alt": "Queen Elizabeth II portrait",
+          "sourceWidth": 335,
+          "sourceHeight": 335,
+          "viewBox": [
+            0,
+            0,
+            335,
+            335
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        },
+        {
+          "src": "assets/product-010/03-display-stand-photobox-20261203.png",
+          "thumbnail": "assets/product-010/03-display-stand-photobox-20261203.png",
+          "alt": "Coin and protective case on a display stand",
+          "sourceWidth": 390,
+          "sourceHeight": 495,
+          "viewBox": [
+            0,
+            0,
+            390,
+            495
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        }
+      ],
       "specificationSource": "https://www.mint.ca/en/shop/coins/pre-2010/$1---silver-coin-henry-kelsey-tricentennial-1990",
       "mintProductNumber": "1201",
       "shippingIncluded": true,
       "shippingCountries": [
         "CA"
-      ]
+      ],
+      "coverImage": 0
     },
     {
       "id": "coin-011",

@@ -1,6 +1,12 @@
 # Top Pocket Find — project handoff
 Updated 2026-12-03. Read this before continuing work. This handoff preserves decisions from the product-listing chat; confirm current source and stock before future edits.
 
+## National Parks actual-item photographs (2026-12-03)
+- Rick requested the next three-photo update, continuing the authorized crop, straighten and publish workflow, for coin-010: the 1985 National Parks Centennial silver dollar.
+- Added original reverse (400×400), Queen Elizabeth II portrait (335×335) and full display stand (390×495), in that order. Measured and leveled the case edges with small rotations and crops; original pixels retained with bicubic interpolation. Assets are under assets/product-010, beginning 01-national-parks-reverse-photobox-20261203.png, followed by 02-elizabeth-portrait-photobox-20261203.png and 03-display-stand-photobox-20261203.png.
+- Replaced homepage and listing placeholders with the new cover and working three-image gallery, thumbnails and enlarged views. Updated only photo-related copy. Preserved all purchase status, prices, quantities and existing unopened/sleeve descriptions. Stand is a photographic prop.
+- Final photos saved in Workspace: https://drive.google.com/drive/folders/1185fieO21w1zh_LL41REep7hcqaJ-gcN . No spend or revenue. Condition/price review and activation remain future decisions.
+
 ## Toronto actual-item photographs (2026-12-03)
 - Rick authorized cropping, straightening and publishing three photographs for coin-009, the 1984 Toronto 150th Anniversary silver dollar.
 - Replaced photo placeholders with reverse (490×490), Queen Elizabeth II portrait (311×311) and display stand (440×590), in that order. Case top edges measured and leveled using original photograph pixels and bicubic rotation; complete stand retained. Assets: assets/product-009/01-toronto-reverse-photobox-20261203.png, 02-elizabeth-portrait-photobox-20261203.png, 03-display-stand-photobox-20261203.png.
