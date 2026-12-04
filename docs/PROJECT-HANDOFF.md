@@ -1,6 +1,13 @@
 # Top Pocket Find — project handoff
 Updated 2026-12-03. Read this before continuing work. This handoff preserves decisions from the product-listing chat; confirm current source and stock before future edits.
 
+## Edmonton photos and Regina alignment (2026-12-03)
+- Rick authorized publishing three new actual-item photos for coin-008, the 1983 World University Games silver dollar, and correcting the Regina cover alignment.
+- Regina cover reprocessed from the original upload with its holder’s top edge level, replacing the slightly clockwise previous version. New asset: assets/product-007/01-regina-reverse-photobox-20261203-v2.png (530×530), used on homepage, catalog, gallery and enlarged view. Earlier asset retained.
+- Edmonton reverse, portrait and stand photos are cropped and straightened with measured rotations using original pixels and bicubic interpolation. Assets under product-008: 01-edmonton-reverse-photobox-20261203.png (449×449), 02-elizabeth-portrait-photobox-20261203.png (508×508), 03-display-stand-photobox-20261203.png (420×550). Stand kept fully visible.
+- Edmonton’s placeholders replaced by its three-photo gallery, thumbnails, enlarged viewer and homepage cover. Photo-related copy now describes actual images. Existing unopened/sleeve description, price, coming-soon status and stock are preserved. Stand is a photographic prop, not an added purchase inclusion.
+- Final Edmonton photos saved in Workspace: https://drive.google.com/drive/folders/1yTnI03WYHXcZpGAeXsSPgNdTLpkkjkqD . No spend or revenue. Price/condition review and activation remain future decisions.
+
 ## Photo box gallery refresh (2026-12-03)
 - Rick authorized cropping, rotating and adding his three new actual-item photos to TPF: latest reverse close-up (upload 021840), Queen Elizabeth II portrait (022839), and display stand (022529).
 - These supersede the older Regina gallery photos. New files: 01-regina-reverse-photobox-20261203.png (530×530), 02-elizabeth-portrait-photobox-20261203.png (520×520), 03-display-stand-photobox-20261203.png (480×480), all under assets/product-007. Cropped and straightened with bicubic rotation only; original photo appearance and coin detail retained. Earlier assets remain available in Git history and the repository.

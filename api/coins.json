@@ -531,8 +531,8 @@
       "includes": "One 1982 Regina Centennial silver dollar in a protective case with original sleeve. Sleeve may show light wear.",
       "images": [
         {
-          "src": "assets/product-007/01-regina-reverse-photobox-20261203.png",
-          "thumbnail": "assets/product-007/01-regina-reverse-photobox-20261203.png",
+          "src": "assets/product-007/01-regina-reverse-photobox-20261203-v2.png",
+          "thumbnail": "assets/product-007/01-regina-reverse-photobox-20261203-v2.png",
           "alt": "Regina Centennial design",
           "sourceWidth": 530,
           "sourceHeight": 530,
@@ -600,13 +600,60 @@
       "faceValueCadPerCoin": 1,
       "grade": null,
       "includes": "One unopened 1983 World University Games silver dollar with its original sleeve.",
-      "images": [],
+      "images": [
+        {
+          "src": "assets/product-008/01-edmonton-reverse-photobox-20261203.png",
+          "thumbnail": "assets/product-008/01-edmonton-reverse-photobox-20261203.png",
+          "alt": "World University Games design",
+          "sourceWidth": 449,
+          "sourceHeight": 449,
+          "viewBox": [
+            0,
+            0,
+            449,
+            449
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        },
+        {
+          "src": "assets/product-008/02-elizabeth-portrait-photobox-20261203.png",
+          "thumbnail": "assets/product-008/02-elizabeth-portrait-photobox-20261203.png",
+          "alt": "Queen Elizabeth II portrait",
+          "sourceWidth": 508,
+          "sourceHeight": 508,
+          "viewBox": [
+            0,
+            0,
+            508,
+            508
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        },
+        {
+          "src": "assets/product-008/03-display-stand-photobox-20261203.png",
+          "thumbnail": "assets/product-008/03-display-stand-photobox-20261203.png",
+          "alt": "Coin and protective case on a display stand",
+          "sourceWidth": 420,
+          "sourceHeight": 550,
+          "viewBox": [
+            0,
+            0,
+            420,
+            550
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        }
+      ],
       "specificationSource": "https://www.mint.ca/en/shop/coins/pre-2010/$1---world-university-games-1983",
       "mintProductNumber": "1206",
       "shippingIncluded": true,
       "shippingCountries": [
         "CA"
-      ]
+      ],
+      "coverImage": 0
     },
     {
       "id": "coin-009",
