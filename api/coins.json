@@ -1104,13 +1104,60 @@
       "faceValueCadPerCoin": 1,
       "grade": null,
       "includes": "One unopened 1993 Stanley Cup Centennial silver dollar with its original sleeve.",
-      "images": [],
+      "images": [
+        {
+          "src": "assets/product-015/01-stanley-cup-reverse-photobox-20261204.png",
+          "thumbnail": "assets/product-015/01-stanley-cup-reverse-photobox-20261204.png",
+          "alt": "Stanley Cup Centennial design",
+          "sourceWidth": 530,
+          "sourceHeight": 530,
+          "viewBox": [
+            0,
+            0,
+            530,
+            530
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        },
+        {
+          "src": "assets/product-015/02-elizabeth-portrait-photobox-20261204.png",
+          "thumbnail": "assets/product-015/02-elizabeth-portrait-photobox-20261204.png",
+          "alt": "Queen Elizabeth II portrait",
+          "sourceWidth": 530,
+          "sourceHeight": 530,
+          "viewBox": [
+            0,
+            0,
+            530,
+            530
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        },
+        {
+          "src": "assets/product-015/03-display-stand-photobox-20261204.png",
+          "thumbnail": "assets/product-015/03-display-stand-photobox-20261204.png",
+          "alt": "Coin and protective case on a display stand",
+          "sourceWidth": 430,
+          "sourceHeight": 590,
+          "viewBox": [
+            0,
+            0,
+            430,
+            590
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        }
+      ],
       "specificationSource": "https://www.mint.ca/en/shop/coins/pre-2010/$1---sterling-silver-coin-100th-anniversary-of-the-stanley-cup-1993",
       "mintProductNumber": "1219",
       "shippingIncluded": true,
       "shippingCountries": [
         "CA"
-      ]
+      ],
+      "coverImage": 0
     },
     {
       "id": "coin-016",

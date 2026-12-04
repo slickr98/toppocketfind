@@ -1,6 +1,12 @@
 # Top Pocket Find — project handoff
 Updated 2026-12-04. Read this before continuing work. This handoff preserves decisions from the product-listing chat; confirm current source and stock before future edits.
 
+## Stanley Cup actual-item photographs (2026-12-04)
+- Rick requested the next three-photo update under the authorized crop, straighten and publish workflow, for coin-015: the 1993 Stanley Cup Centennial sterling silver dollar.
+- Added hockey/Stanley Cup reverse (530×530), Queen Elizabeth II portrait (530×530) and complete display stand (430×590), in that order. Measured and leveled case edges with small rotations and crops using original pixels and bicubic interpolation. Coin and case details retained. Assets under assets/product-015: 01-stanley-cup-reverse-photobox-20261204.png, 02-elizabeth-portrait-photobox-20261204.png, 03-display-stand-photobox-20261204.png.
+- Replaced homepage and listing photo placeholders with the new cover, three-image gallery, thumbnails and enlarged views. Updated photo-related wording; preserved prices, quantities, coming-soon status, existing unopened/sleeve description and all other products. Stand is a photographic prop.
+- Final photos saved in Workspace: https://drive.google.com/drive/folders/1nPgZZHhdalJYWpuOQllpIsBZnT_eifT9 . No spend or revenue. Condition/price review and activation remain separate future decisions.
+
 ## Stagecoach actual-item photographs (2026-12-04)
 - Rick requested the next three-photo update under the authorized crop, straighten and publish workflow, for coin-014: the 1992 Kingston to York Stagecoach sterling silver dollar.
 - Added stagecoach reverse (590×590), Queen Elizabeth II portrait (600×600) and complete display stand (440×540), in that order. Measured and leveled case edges with small rotations and crops using original pixels and bicubic interpolation; coin and case details retained. The supplied stand photograph is softer than the close-ups and is retained as the third presentation view. Assets under assets/product-014: 01-stagecoach-reverse-photobox-20261204.png, 02-elizabeth-portrait-photobox-20261204.png, 03-display-stand-photobox-20261204.png.
