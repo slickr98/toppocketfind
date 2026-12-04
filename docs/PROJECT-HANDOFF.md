@@ -100,7 +100,7 @@ Specifications describe the Mint's proof issues; verify the actual items' finish
 The original six entries and their live quantities were preserved. The 1982 listing remains unchanged.
 
 ## Current position
-Eight purchasable coin listings and eight coming-soon silver-dollar previews are published at https://www.toppocketfind.ca/.
+Nine purchasable coin listings and seven coming-soon silver-dollar previews are published at https://www.toppocketfind.ca/.
 GitHub: slickr98/toppocketfind, main. GitHub Pages frontend; Flask backend on Render at https://tpf-api.onrender.com. Preserve existing hosting and design.
 
 ## Anonymous traffic reporting (2026-11-23)
@@ -179,3 +179,9 @@ Rick approved spelling out “Twenty Dollar” in the six $20 coin listing title
 - Updated catalog availability, product metadata, price/quantity controls, included/condition copy and collection card. Preserved all photographs and protective-case/original-sleeve/light-wear wording. coin-009 through coin-016 remain coming soon.
 - This is an existing production stock id: explicitly set tpf_live.stock coin-008 from 0 to 2 only after checking reservations, and refresh the backend to load the approved catalog price. Catalog changes outside Render's server root do not trigger an automatic deploy. Preserve subsequent live stock after sales; this is not an instruction to reset it.
 - Verification covers both individually sold silver-dollar prices, two-coin cart caps and server-authoritative prices/stock reservations with mocked Stripe calls. No actual purchase is used for testing.
+
+## Toronto 150th Anniversary activation (2026-12-04)
+- Rick approved coin-009 (1984 Toronto 150th Anniversary) at CAD37.50 per coin, quantity 2, sold individually with shipping included within Canada. His supplied sold results include delivered totals of CAD34.95, CAD39.34, CAD39.49 and CAD40; condition and packaging can differ.
+- Catalog, collection card, product metadata, purchase controls and included/condition copy reflect activation, retaining protective-case/original-sleeve/light-wear wording and all photographs. coin-010 through coin-016 remain coming soon. Other prices and stock must be preserved.
+- This existing production id needs its explicit live stock update from 0 to 2 after a reservation check, followed by backend refresh to load the approved price. Catalog edits outside Render's server root do not auto-deploy. Do not reset stock from this historical note after sales.
+- Verification covers all three individually sold silver dollars, approved server prices, two-coin stock limits and included Canadian shipping with mocked Stripe calls. No actual purchase is used for testing.
