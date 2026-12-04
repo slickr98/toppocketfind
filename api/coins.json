@@ -888,13 +888,60 @@
       "faceValueCadPerCoin": 1,
       "grade": null,
       "includes": "One unopened 1987 John Davis silver dollar with its original sleeve.",
-      "images": [],
+      "images": [
+        {
+          "src": "assets/product-012/01-john-davis-reverse-photobox-20261204.png",
+          "thumbnail": "assets/product-012/01-john-davis-reverse-photobox-20261204.png",
+          "alt": "John Davis Strait design",
+          "sourceWidth": 570,
+          "sourceHeight": 570,
+          "viewBox": [
+            0,
+            0,
+            570,
+            570
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        },
+        {
+          "src": "assets/product-012/02-elizabeth-portrait-photobox-20261204.png",
+          "thumbnail": "assets/product-012/02-elizabeth-portrait-photobox-20261204.png",
+          "alt": "Queen Elizabeth II portrait",
+          "sourceWidth": 570,
+          "sourceHeight": 570,
+          "viewBox": [
+            0,
+            0,
+            570,
+            570
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        },
+        {
+          "src": "assets/product-012/03-display-stand-photobox-20261204.png",
+          "thumbnail": "assets/product-012/03-display-stand-photobox-20261204.png",
+          "alt": "Coin and protective case on a display stand",
+          "sourceWidth": 440,
+          "sourceHeight": 480,
+          "viewBox": [
+            0,
+            0,
+            440,
+            480
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        }
+      ],
       "specificationSource": "https://www.mint.ca/en-us/shopping/archives/pre-2010/$1---silver-coin-national-parks-centennial-1985",
       "mintProductNumber": "1200",
       "shippingIncluded": true,
       "shippingCountries": [
         "CA"
-      ]
+      ],
+      "coverImage": 0
     },
     {
       "id": "coin-013",
