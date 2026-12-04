@@ -100,7 +100,7 @@ Specifications describe the Mint's proof issues; verify the actual items' finish
 The original six entries and their live quantities were preserved. The 1982 listing remains unchanged.
 
 ## Current position
-Fifteen purchasable coin listings and one coming-soon silver-dollar preview are published at https://www.toppocketfind.ca/.
+Sixteen purchasable coin listings, including all ten newly photographed silver dollars, are published at https://www.toppocketfind.ca/.
 GitHub: slickr98/toppocketfind, main. GitHub Pages frontend; Flask backend on Render at https://tpf-api.onrender.com. Preserve existing hosting and design.
 
 ## Anonymous traffic reporting (2026-11-23)
@@ -221,3 +221,9 @@ Rick approved spelling out “Twenty Dollar” in the six $20 coin listing title
 - Catalog, collection card, product metadata, purchase controls and included/condition copy reflect activation, preserving all photographs, protective case/original sleeve/light sleeve wear disclosures and existing specifications. Only coin-016 remains coming soon; preserve every other price and live stock.
 - Existing production id requires explicit stock activation from 0 to 3 after checking reservations, plus backend refresh to load its approved 6500-cent price. Catalog changes outside Render's server root do not auto-deploy. Do not reset live stock from this historical note after sales.
 - Verification covers the approved price, three individually purchasable coins, cart cap, server pricing/reservations and included Canadian shipping with mocked Stripe calls. No actual purchase is used for testing.
+
+## John McIntosh activation; silver-dollar batch complete (2026-12-04)
+- Rick explicitly approved coin-016 (1996 John McIntosh Sterling Silver Dollar) at CAD65, quantity ONE, and publishing. A single coin in a protective case with original sleeve; sleeve may show light wear; no grade assigned. Shipping included within Canada. Do not infer or increase stock beyond his single-coin instruction.
+- Catalog, collection card, metadata, purchase controls and included/condition copy reflect availability; all photos retained. Preserve every other price and live stock. This completes activation of coin-007 through coin-016; all sixteen coin listings are purchasable subject to live stock.
+- Existing production id requires explicit live stock activation from 0 to 1 after a reservation check, plus backend refresh to load its approved 6500-cent price. Catalog changes outside Render's server root do not auto-deploy. This historical note must not reset stock after sales.
+- Verification covers approved server price, one-coin stock cap and reservations using mocked Stripe calls. Retained meaningful coming-soon safeguards using scoped test fixtures now that no live catalog products are coming soon. No actual purchase is used for testing.

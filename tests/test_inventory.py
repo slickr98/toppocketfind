@@ -74,7 +74,7 @@ class CheckoutTests(unittest.TestCase):
         self.assertEqual(self.quantity(), 1)
 
     def test_approved_silver_dollar_prices_stock_and_reservations(self):
-        for product_id, cents, stock in [('coin-007', 4250, 2), ('coin-008', 3750, 2), ('coin-009', 3750, 2), ('coin-010', 3500, 2), ('coin-011', 3500, 2), ('coin-012', 3750, 2), ('coin-013', 3750, 2), ('coin-014', 6500, 3), ('coin-015', 6500, 3)]:
+        for product_id, cents, stock in [('coin-007', 4250, 2), ('coin-008', 3750, 2), ('coin-009', 3750, 2), ('coin-010', 3500, 2), ('coin-011', 3500, 2), ('coin-012', 3750, 2), ('coin-013', 3750, 2), ('coin-014', 6500, 3), ('coin-015', 6500, 3), ('coin-016', 6500, 1)]:
             with self.subTest(product=product_id):
                 before = self.new_store().quantities()
                 self.assertEqual(before[product_id], stock)
@@ -104,9 +104,10 @@ class CheckoutTests(unittest.TestCase):
 
     def test_coming_soon_coin_cannot_start_checkout(self):
         upcoming = [row for row in backend.CATALOG.values() if row.get('status') == 'coming-soon']
-        self.assertEqual(len(upcoming), 1)
+        self.assertEqual(len(upcoming), 0)
+        upcoming = [dict(backend.CATALOG['coin-016'], status='coming-soon', purchasable=False, quantityAvailable=0, priceCents=None)]
         for row in upcoming:
-            with self.subTest(item=row['id']):
+            with self.subTest(item=row['id']), patch.dict(backend.CATALOG, {row['id']: row}):
                 self.assertEqual(row['quantityAvailable'], 0)
                 response = self.client.post('/create-checkout-session', json={'items': [{'id': row['id'], 'qty': 1}]})
                 self.assertEqual(response.status_code, 400)
