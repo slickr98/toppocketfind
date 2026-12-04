@@ -1,5 +1,11 @@
 # Top Pocket Find — project handoff
-Updated 2026-12-03. Read this before continuing work. This handoff preserves decisions from the product-listing chat; confirm current source and stock before future edits.
+Updated 2026-12-04. Read this before continuing work. This handoff preserves decisions from the product-listing chat; confirm current source and stock before future edits.
+
+## Vancouver actual-item photographs (2026-12-04)
+- Rick authorized cropping, straightening and publishing three actual-item photographs for coin-011, the 1986 Vancouver Centennial silver dollar.
+- Added locomotive reverse (620×620), Queen Elizabeth II portrait (610×610) and full display stand (430×430), in that order. Measured and leveled case edges using small rotations and crops with bicubic interpolation. Original coin and case details retained. Assets under assets/product-011: 01-vancouver-reverse-photobox-20261204.png, 02-elizabeth-portrait-photobox-20261204.png, 03-display-stand-photobox-20261204.png.
+- Replaced homepage and listing photo placeholders with the new cover, three-image gallery, thumbnails and enlarged views. Updated photo-related wording; preserved price, stock, coming-soon status, existing unopened/sleeve description and all other products. Stand is a photographic prop.
+- Final photos saved in Workspace: https://drive.google.com/drive/folders/1a2a8n4mmze8v_rmQa4x5cdb5733dEYxs . No spend or revenue. Condition/price review and activation remain future decisions.
 
 ## National Parks actual-item photographs (2026-12-03)
 - Rick requested the next three-photo update, continuing the authorized crop, straighten and publish workflow, for coin-010: the 1985 National Parks Centennial silver dollar.

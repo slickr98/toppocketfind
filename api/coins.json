@@ -816,13 +816,60 @@
       "faceValueCadPerCoin": 1,
       "grade": null,
       "includes": "One unopened 1986 Vancouver Centennial silver dollar with its original sleeve.",
-      "images": [],
+      "images": [
+        {
+          "src": "assets/product-011/01-vancouver-reverse-photobox-20261204.png",
+          "thumbnail": "assets/product-011/01-vancouver-reverse-photobox-20261204.png",
+          "alt": "Vancouver Centennial design",
+          "sourceWidth": 620,
+          "sourceHeight": 620,
+          "viewBox": [
+            0,
+            0,
+            620,
+            620
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        },
+        {
+          "src": "assets/product-011/02-elizabeth-portrait-photobox-20261204.png",
+          "thumbnail": "assets/product-011/02-elizabeth-portrait-photobox-20261204.png",
+          "alt": "Queen Elizabeth II portrait",
+          "sourceWidth": 610,
+          "sourceHeight": 610,
+          "viewBox": [
+            0,
+            0,
+            610,
+            610
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        },
+        {
+          "src": "assets/product-011/03-display-stand-photobox-20261204.png",
+          "thumbnail": "assets/product-011/03-display-stand-photobox-20261204.png",
+          "alt": "Coin and protective case on a display stand",
+          "sourceWidth": 430,
+          "sourceHeight": 430,
+          "viewBox": [
+            0,
+            0,
+            430,
+            430
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        }
+      ],
       "specificationSource": "https://www.mint.ca/en/shop/coins/pre-2010/$1---silver-coin-vancouver-centennial-1986",
       "mintProductNumber": "1221",
       "shippingIncluded": true,
       "shippingCountries": [
         "CA"
-      ]
+      ],
+      "coverImage": 0
     },
     {
       "id": "coin-012",
