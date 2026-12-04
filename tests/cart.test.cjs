@@ -18,7 +18,7 @@ test('quantity accumulates to stock cap, totals in cents, remove frees bag space
   const {shop} = await setup();
   shop.add('coin-001', 1); shop.add('coin-001', 2);
   assert.equal(shop.get()[0].qty, 3);
-  assert.equal(shop.get()[0].priceCents * shop.get()[0].qty, 16485);
+  assert.equal(shop.get()[0].priceCents * shop.get()[0].qty, 12750);
   assert.throws(() => shop.add('coin-001', 1));
   shop.setQuantity('coin-001', 2); shop.add('coin-001', 1);
   assert.equal(shop.get()[0].qty, 3);
@@ -29,7 +29,7 @@ test('bad local data and manipulated prices are normalized', async () => {
     const {shop} = await setup(text); assert.equal(shop.get().length, 0);
   }
   const {shop} = await setup(JSON.stringify([{id:'coin-001',qty:999,priceCents:1,title:'fake',maxQty:999}]));
-  assert.equal(shop.get()[0].qty, 3); assert.equal(shop.get()[0].priceCents, 5495);
+  assert.equal(shop.get()[0].qty, 3); assert.equal(shop.get()[0].priceCents, 4250);
   assert.equal(shop.get()[0].title, coin.title);
 });
 test('live stock refresh clamps existing bag and handles sold out', async () => {

@@ -68,7 +68,7 @@ class CheckoutTests(unittest.TestCase):
     def test_server_price_and_canada_shipping(self):
         self.assertEqual(self.checkout(2, priceCents=1, title='Fake').status_code, 200)
         params = self.create_mock.call_args.kwargs
-        self.assertEqual(params['line_items'][0]['price_data']['unit_amount'], 5495)
+        self.assertEqual(params['line_items'][0]['price_data']['unit_amount'], 4250)
         self.assertEqual(params['shipping_address_collection']['allowed_countries'], ['CA'])
         self.assertEqual(params['shipping_options'][0]['shipping_rate_data']['fixed_amount']['amount'], 0)
         self.assertEqual(self.quantity(), 1)
