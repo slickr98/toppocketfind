@@ -73,24 +73,26 @@ class CheckoutTests(unittest.TestCase):
         self.assertEqual(params['shipping_options'][0]['shipping_rate_data']['fixed_amount']['amount'], 0)
         self.assertEqual(self.quantity(), 1)
 
-    def test_regina_price_stock_and_reservations(self):
-        before = self.new_store().quantities()
-        self.assertEqual(before['coin-007'], 2)
-        response = self.client.post('/create-checkout-session', json={
-            'items': [{'id': 'coin-007', 'qty': 2, 'priceCents': 1}]})
-        self.assertEqual(response.status_code, 200)
-        params = self.create_mock.call_args.kwargs
-        self.assertEqual(params['line_items'][0]['price_data']['unit_amount'], 4250)
-        self.assertEqual(params['line_items'][0]['quantity'], 2)
-        self.assertEqual(params['shipping_address_collection']['allowed_countries'], ['CA'])
-        self.assertEqual(params['shipping_options'][0]['shipping_rate_data']['fixed_amount']['amount'], 0)
-        self.assertEqual(self.sessions['cs_test_1']['amount_total'], 8500)
-        after = self.new_store().quantities()
-        self.assertEqual(after['coin-007'], 0)
-        self.assertEqual({key: val for key, val in before.items() if key != 'coin-007'},
-                         {key: val for key, val in after.items() if key != 'coin-007'})
-        self.assertEqual(self.client.post('/create-checkout-session', json={
-            'items': [{'id': 'coin-007', 'qty': 1}]}).status_code, 409)
+    def test_approved_silver_dollar_prices_stock_and_reservations(self):
+        for product_id, cents in [('coin-007', 4250), ('coin-008', 3750)]:
+            with self.subTest(product=product_id):
+                before = self.new_store().quantities()
+                self.assertEqual(before[product_id], 2)
+                response = self.client.post('/create-checkout-session', json={
+                    'items': [{'id': product_id, 'qty': 2, 'priceCents': 1}]})
+                self.assertEqual(response.status_code, 200)
+                params = self.create_mock.call_args.kwargs
+                self.assertEqual(params['line_items'][0]['price_data']['unit_amount'], cents)
+                self.assertEqual(params['line_items'][0]['quantity'], 2)
+                self.assertEqual(params['shipping_address_collection']['allowed_countries'], ['CA'])
+                self.assertEqual(params['shipping_options'][0]['shipping_rate_data']['fixed_amount']['amount'], 0)
+                self.assertEqual(self.sessions[f'cs_test_{self.serial}']['amount_total'], cents * 2)
+                after = self.new_store().quantities()
+                self.assertEqual(after[product_id], 0)
+                self.assertEqual({key: val for key, val in before.items() if key != product_id},
+                                 {key: val for key, val in after.items() if key != product_id})
+                self.assertEqual(self.client.post('/create-checkout-session', json={
+                    'items': [{'id': product_id, 'qty': 1}]}).status_code, 409)
 
     def test_invalid_quantities_and_ids(self):
         for qty in (0, -1, 4, 1.5, '2', True, None):
@@ -102,7 +104,7 @@ class CheckoutTests(unittest.TestCase):
 
     def test_coming_soon_coin_cannot_start_checkout(self):
         upcoming = [row for row in backend.CATALOG.values() if row.get('status') == 'coming-soon']
-        self.assertEqual(len(upcoming), 9)
+        self.assertEqual(len(upcoming), 8)
         for row in upcoming:
             with self.subTest(item=row['id']):
                 self.assertEqual(row['quantityAvailable'], 0)

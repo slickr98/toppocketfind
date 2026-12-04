@@ -100,7 +100,7 @@ Specifications describe the Mint's proof issues; verify the actual items' finish
 The original six entries and their live quantities were preserved. The 1982 listing remains unchanged.
 
 ## Current position
-Seven purchasable coin listings and nine coming-soon silver-dollar previews are published at https://www.toppocketfind.ca/.
+Eight purchasable coin listings and eight coming-soon silver-dollar previews are published at https://www.toppocketfind.ca/.
 GitHub: slickr98/toppocketfind, main. GitHub Pages frontend; Flask backend on Render at https://tpf-api.onrender.com. Preserve existing hosting and design.
 
 ## Anonymous traffic reporting (2026-11-23)
@@ -173,3 +173,9 @@ Rick approved spelling out “Twenty Dollar” in the six $20 coin listing title
 - Published activation commit 25035bcba92c3ddc3ebdb2a93b177213eb675f43; Pages succeeded and Render deploy dep-dc9du5k0916s7390lib0 became live on that commit. The backend required an explicit refresh because catalog changes outside its server root do not trigger auto-deploy.
 - Live tpf_live.stock coin-007 changed from 0 to 2 after confirming no active reservations. All other stock stayed unchanged. Live /inventory confirmed Regina quantity 2, checkoutReady true, paymentMode live. Browser verified Add to cart, two-coin cap, CAD85 total and included shipping, then cleared only the verification cart without starting a payment.
 - Corrected the shared cart's obsolete Santa-specific shipping caption to apply to the whole order.
+
+## World University Games activation (2026-12-04)
+- Rick approved coin-008 (1983 World University Games) at CAD37.50 each, quantity 2, sold individually with shipping included within Canada. Price follows his supplied sold listings, including proof examples at CAD34.95 and CAD37.49 delivered; packaging/condition can differ.
+- Updated catalog availability, product metadata, price/quantity controls, included/condition copy and collection card. Preserved all photographs and protective-case/original-sleeve/light-wear wording. coin-009 through coin-016 remain coming soon.
+- This is an existing production stock id: explicitly set tpf_live.stock coin-008 from 0 to 2 only after checking reservations, and refresh the backend to load the approved catalog price. Catalog changes outside Render's server root do not trigger an automatic deploy. Preserve subsequent live stock after sales; this is not an instruction to reset it.
+- Verification covers both individually sold silver-dollar prices, two-coin cart caps and server-authoritative prices/stock reservations with mocked Stripe calls. No actual purchase is used for testing.
