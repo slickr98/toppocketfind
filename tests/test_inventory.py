@@ -74,7 +74,7 @@ class CheckoutTests(unittest.TestCase):
         self.assertEqual(self.quantity(), 1)
 
     def test_approved_silver_dollar_prices_stock_and_reservations(self):
-        for product_id, cents, stock in [('coin-007', 4250, 2), ('coin-008', 3750, 2), ('coin-009', 3750, 2), ('coin-010', 3500, 2), ('coin-011', 3500, 2), ('coin-012', 3750, 2), ('coin-013', 3750, 2), ('coin-014', 6500, 3)]:
+        for product_id, cents, stock in [('coin-007', 4250, 2), ('coin-008', 3750, 2), ('coin-009', 3750, 2), ('coin-010', 3500, 2), ('coin-011', 3500, 2), ('coin-012', 3750, 2), ('coin-013', 3750, 2), ('coin-014', 6500, 3), ('coin-015', 6500, 3)]:
             with self.subTest(product=product_id):
                 before = self.new_store().quantities()
                 self.assertEqual(before[product_id], stock)
@@ -104,7 +104,7 @@ class CheckoutTests(unittest.TestCase):
 
     def test_coming_soon_coin_cannot_start_checkout(self):
         upcoming = [row for row in backend.CATALOG.values() if row.get('status') == 'coming-soon']
-        self.assertEqual(len(upcoming), 2)
+        self.assertEqual(len(upcoming), 1)
         for row in upcoming:
             with self.subTest(item=row['id']):
                 self.assertEqual(row['quantityAvailable'], 0)
