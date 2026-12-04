@@ -63,7 +63,7 @@ test('unavailable backend never claims checkout is ready', async () => {
 
 test('coming-soon coins stay out of carts even when stock service reports stock', async () => {
   const upcoming = JSON.parse(fs.readFileSync('api/coins.json')).products.filter(row => row.status === 'coming-soon');
-  assert.deepEqual(upcoming.map(row => row.year), [1992, 1993, 1996]);
+  assert.deepEqual(upcoming.map(row => row.year), [1993, 1996]);
   for (const row of upcoming) {
     assert.equal(row.purchasable, false);
     assert.equal(row.quantityAvailable, 0);
@@ -83,14 +83,14 @@ test('coming-soon coins stay out of carts even when stock service reports stock'
 });
 
 
-for (const [id, cents] of [['coin-007', 4250], ['coin-008', 3750], ['coin-009', 3750], ['coin-010', 3500], ['coin-011', 3500], ['coin-012', 3750], ['coin-013', 3750]]) {
-  test(`${id} sells individually at its approved price with a two-coin stock limit`, async () => {
+for (const [id, cents, stock] of [['coin-007', 4250, 2], ['coin-008', 3750, 2], ['coin-009', 3750, 2], ['coin-010', 3500, 2], ['coin-011', 3500, 2], ['coin-012', 3750, 2], ['coin-013', 3750, 2], ['coin-014', 6500, 3]]) {
+  test(`${id} sells individually at its approved price with a ${stock}-coin stock limit`, async () => {
     const product = JSON.parse(fs.readFileSync('api/coins.json')).products.find(row => row.id === id);
     const {shop} = await setup('[]', [product]);
-    shop.add(product.id, 2);
-    assert.equal(shop.get()[0].qty, 2);
+    shop.add(product.id, stock);
+    assert.equal(shop.get()[0].qty, stock);
     assert.equal(shop.get()[0].priceCents, cents);
-    assert.equal(shop.get()[0].priceCents * shop.get()[0].qty, cents * 2);
+    assert.equal(shop.get()[0].priceCents * shop.get()[0].qty, cents * stock);
     assert.throws(() => shop.add(product.id, 1));
   });
 }

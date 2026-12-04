@@ -100,7 +100,7 @@ Specifications describe the Mint's proof issues; verify the actual items' finish
 The original six entries and their live quantities were preserved. The 1982 listing remains unchanged.
 
 ## Current position
-Thirteen purchasable coin listings and three coming-soon silver-dollar previews are published at https://www.toppocketfind.ca/.
+Fourteen purchasable coin listings and two coming-soon silver-dollar previews are published at https://www.toppocketfind.ca/.
 GitHub: slickr98/toppocketfind, main. GitHub Pages frontend; Flask backend on Render at https://tpf-api.onrender.com. Preserve existing hosting and design.
 
 ## Anonymous traffic reporting (2026-11-23)
@@ -209,3 +209,9 @@ Rick approved spelling out “Twenty Dollar” in the six $20 coin listing title
 - Catalog, collection card, product metadata, purchase controls and included/condition copy reflect activation, preserving protective-case/original-sleeve/light-wear disclosures and all photos. coin-014 through coin-016 remain coming soon; preserve all other prices and stock.
 - This existing production id requires explicit live stock activation from 0 to 2 after checking reservations and a backend refresh to load 3750 cents. Catalog changes outside Render's server root do not auto-deploy. Do not reset stock from this historical note after sales.
 - Verification covers seven activated commemorative silver-dollar listings, approved server prices, two-coin limits and included Canadian shipping using mocked Stripe calls. No actual purchase is used for testing.
+
+## Kingston to York Stagecoach activation (2026-12-04)
+- Rick approved coin-014 (1992 Kingston to York Stagecoach Sterling Silver Dollar) at CAD65 per coin, quantity THREE, sold individually with shipping included within Canada. One quantity is one coin; not a three-coin lot. Supplied sold examples totalled CAD63 delivered (cased auction, one bid) and CAD79.99 delivered (seller-described Ultra Heavy Cameo); condition/packaging may differ.
+- Catalog, collection card, product metadata, purchase controls and included/condition copy reflect activation, preserving original photographs, protective case/original sleeve/light sleeve wear disclosures and existing specifications. coin-015 and coin-016 remain coming soon; preserve other prices and live stock.
+- Existing production id needs explicit stock activation from 0 to 3 after a reservation check plus backend refresh to load the approved 6500-cent price. Catalog edits outside Render's server root do not auto-deploy. This historical note must not reset live stock after sales.
+- Verification includes the approved price, three individually purchasable coins, stock cap and server reservations with mocked Stripe calls; no actual purchase is used for testing.
