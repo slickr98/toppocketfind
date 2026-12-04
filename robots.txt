@@ -1,0 +1,9 @@
+# Public shop pages and assets may be crawled.
+# Cart, confirmation, tracking and retired game pages use HTML noindex tags.
+# They remain crawlable so search engines can read those tags.
+User-agent: *
+Disallow: /docs/
+Disallow: /server/
+Disallow: /tests/
+
+Sitemap: https://www.toppocketfind.ca/sitemap.xml
