@@ -100,7 +100,7 @@ Specifications describe the Mint's proof issues; verify the actual items' finish
 The original six entries and their live quantities were preserved. The 1982 listing remains unchanged.
 
 ## Current position
-Twelve purchasable coin listings and four coming-soon silver-dollar previews are published at https://www.toppocketfind.ca/.
+Thirteen purchasable coin listings and three coming-soon silver-dollar previews are published at https://www.toppocketfind.ca/.
 GitHub: slickr98/toppocketfind, main. GitHub Pages frontend; Flask backend on Render at https://tpf-api.onrender.com. Preserve existing hosting and design.
 
 ## Anonymous traffic reporting (2026-11-23)
@@ -203,3 +203,9 @@ Rick approved spelling out “Twenty Dollar” in the six $20 coin listing title
 - Catalog, collection card, product metadata, purchase controls and included/condition copy reflect activation, preserving protective-case/original-sleeve/light-wear disclosures and all photographs. coin-013 through coin-016 remain coming soon; preserve all other prices and live stock.
 - This existing production id needs explicit live stock activation from 0 to 2 after checking reservations and a backend refresh to load its approved 3750-cent price. Catalog changes outside Render's server root do not auto-deploy. This historical note must not reset stock after sales.
 - Verification covers six activated commemorative silver-dollar listings, their approved server prices, two-coin limits and included Canadian shipping using mocked Stripe calls. No actual purchase is used for testing.
+
+## Saint-Maurice Ironworks activation (2026-12-04)
+- Rick approved coin-013 (1988 Saint-Maurice Ironworks) at CAD37.50 each, quantity 2, sold individually with shipping included within Canada. His latest 1988 paste showed active listings; earlier supplied sold results included CAD35.49 delivered (Oct. 1) and CAD49.95 delivered (Aug. 17). Condition/packaging may differ. Rick explicitly approved proceeding at CAD37.50 without another sold-results paste.
+- Catalog, collection card, product metadata, purchase controls and included/condition copy reflect activation, preserving protective-case/original-sleeve/light-wear disclosures and all photos. coin-014 through coin-016 remain coming soon; preserve all other prices and stock.
+- This existing production id requires explicit live stock activation from 0 to 2 after checking reservations and a backend refresh to load 3750 cents. Catalog changes outside Render's server root do not auto-deploy. Do not reset stock from this historical note after sales.
+- Verification covers seven activated commemorative silver-dollar listings, approved server prices, two-coin limits and included Canadian shipping using mocked Stripe calls. No actual purchase is used for testing.
