@@ -1032,13 +1032,60 @@
       "faceValueCadPerCoin": 1,
       "grade": null,
       "includes": "One unopened 1992 Kingston to York Stagecoach silver dollar with its original sleeve.",
-      "images": [],
+      "images": [
+        {
+          "src": "assets/product-014/01-stagecoach-reverse-photobox-20261204.png",
+          "thumbnail": "assets/product-014/01-stagecoach-reverse-photobox-20261204.png",
+          "alt": "Kingston to York Stagecoach design",
+          "sourceWidth": 590,
+          "sourceHeight": 590,
+          "viewBox": [
+            0,
+            0,
+            590,
+            590
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        },
+        {
+          "src": "assets/product-014/02-elizabeth-portrait-photobox-20261204.png",
+          "thumbnail": "assets/product-014/02-elizabeth-portrait-photobox-20261204.png",
+          "alt": "Queen Elizabeth II portrait",
+          "sourceWidth": 600,
+          "sourceHeight": 600,
+          "viewBox": [
+            0,
+            0,
+            600,
+            600
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        },
+        {
+          "src": "assets/product-014/03-display-stand-photobox-20261204.png",
+          "thumbnail": "assets/product-014/03-display-stand-photobox-20261204.png",
+          "alt": "Coin and protective case on a display stand",
+          "sourceWidth": 440,
+          "sourceHeight": 540,
+          "viewBox": [
+            0,
+            0,
+            440,
+            540
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        }
+      ],
       "specificationSource": "https://www.mint.ca/en/shop/coins/pre-2010/$1---sterling-silver-coin-kingston-to-york-stagecoach-1992",
       "mintProductNumber": "1217",
       "shippingIncluded": true,
       "shippingCountries": [
         "CA"
-      ]
+      ],
+      "coverImage": 0
     },
     {
       "id": "coin-015",

@@ -1,6 +1,12 @@
 # Top Pocket Find — project handoff
 Updated 2026-12-04. Read this before continuing work. This handoff preserves decisions from the product-listing chat; confirm current source and stock before future edits.
 
+## Stagecoach actual-item photographs (2026-12-04)
+- Rick requested the next three-photo update under the authorized crop, straighten and publish workflow, for coin-014: the 1992 Kingston to York Stagecoach sterling silver dollar.
+- Added stagecoach reverse (590×590), Queen Elizabeth II portrait (600×600) and complete display stand (440×540), in that order. Measured and leveled case edges with small rotations and crops using original pixels and bicubic interpolation; coin and case details retained. The supplied stand photograph is softer than the close-ups and is retained as the third presentation view. Assets under assets/product-014: 01-stagecoach-reverse-photobox-20261204.png, 02-elizabeth-portrait-photobox-20261204.png, 03-display-stand-photobox-20261204.png.
+- Replaced homepage and listing photo placeholders with the new cover, three-image gallery, thumbnails and enlarged views. Updated photo-related wording; preserved prices, stock, coming-soon status, existing unopened/sleeve description and all other products. Stand is a photographic prop.
+- Final photos saved in Workspace: https://drive.google.com/drive/folders/12K-FrapJ07K8w6rPCus-kNj1XElXD4yz . No spend or revenue. Condition/price review and activation remain separate future decisions.
+
 ## Saint-Maurice Ironworks actual-item photographs (2026-12-04)
 - Rick requested the next three-photo update under the authorized crop, straighten and publish workflow, for coin-013: the 1988 Saint-Maurice Ironworks silver dollar.
 - Added blacksmith/Ironworks reverse (500×500), Queen Elizabeth II portrait (516×516) and complete display stand (440×490), in that order. Measured and leveled case edges with small rotations and crops using original pixels and bicubic interpolation. Coin and case details retained. Assets under assets/product-013: 01-ironworks-reverse-photobox-20261204.png, 02-elizabeth-portrait-photobox-20261204.png, 03-display-stand-photobox-20261204.png.
