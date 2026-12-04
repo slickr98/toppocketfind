@@ -1,0 +1,88 @@
+const {test} = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const products = JSON.parse(fs.readFileSync('api/coins.json')).products;
+const metadataFor = product => JSON.parse(fs.readFileSync(product.url, 'utf8')
+  .match(/<script id="search-metadata" type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+
+async function setup(product = products[0]) {
+  const element = {textContent: JSON.stringify(metadataFor(product))};
+  const window = new EventTarget();
+  let current = {...product};
+  let status = {checking: true, failed: false, paymentMode: null};
+  let ready = true;
+  window.tpfShop = {ready: Promise.resolve(), product: () => current,
+    stockStatus: () => status, checkoutReady: () => ready};
+  const context = {window, document: {getElementById: () => element,
+    body: {dataset: {productId: product.id}}}};
+  vm.runInNewContext(fs.readFileSync('js/search-metadata.js', 'utf8'), context);
+  await window.tpfShop.ready;
+  return {element, current, status, setReady: value => { ready = value; },
+    update: () => window.dispatchEvent(new Event('tpf:stock')),
+    offer: () => JSON.parse(element.textContent)['@graph'].find(p => p['@type'] === 'Product').offers};
+}
+
+test('all static offers match checkout prices, represent actual photographs and avoid seed-stock claims', () => {
+  for (const product of products) {
+    const data = metadataFor(product);
+    const item = data['@graph'].find(p => p['@type'] === 'Product');
+    assert.equal(item.sku, product.id);
+    assert.equal(item.offers.price, (product.priceCents / 100).toFixed(2));
+    assert.equal(item.offers.priceCurrency, 'CAD');
+    assert.equal(item.offers.availability, undefined);
+    assert.equal(item.offers.inventoryLevel, undefined);
+    assert.equal(item.aggregateRating, undefined);
+    assert.equal(item.gtin, undefined);
+    const actual = product.images.filter(p => !['packaging', 'presentation'].includes(p.kind)).map(p => p.src);
+    assert.ok(item.image.length > 0);
+    for (const image of item.image) {
+      assert.ok(actual.includes(new URL(image.contentUrl).pathname.slice(1)));
+      assert.equal(image.url, image.contentUrl);
+      assert.ok(image.caption.startsWith(product.title));
+    }
+    assert.equal(item.offers.shippingDetails.shippingRate.value, 0);
+    assert.equal(item.offers.shippingDetails.shippingDestination.addressCountry, 'CA');
+    const returns = item.offers.hasMerchantReturnPolicy;
+    assert.equal(returns.merchantReturnDays, 14);
+    assert.equal(returns.returnFees, 'https://schema.org/ReturnFeesCustomerResponsibility');
+    assert.equal(returns.itemDefectReturnFees, 'https://schema.org/FreeReturn');
+  }
+});
+
+test('stock updates cover available, sold out, retries, failures and recovery without fetching again', async () => {
+  const s = await setup();
+  assert.equal(s.offer().availability, undefined);
+  Object.assign(s.status, {checking: false, paymentMode: 'live'}); s.update();
+  assert.equal(s.offer().availability, 'https://schema.org/InStock');
+  s.current.quantityAvailable = 0; s.update();
+  assert.equal(s.offer().availability, 'https://schema.org/OutOfStock');
+  s.status.checking = true; s.update();
+  assert.equal(s.offer().availability, undefined);
+  Object.assign(s.status, {checking: false, failed: true}); s.update();
+  assert.equal(s.offer().availability, undefined);
+  s.current.quantityAvailable = 1; s.status.failed = false; s.update();
+  assert.equal(s.offer().availability, 'https://schema.org/InStock');
+});
+
+test('test-mode or disabled checkout does not advertise live stock, while catalog price changes propagate', async () => {
+  const s = await setup();
+  Object.assign(s.status, {checking: false, paymentMode: 'test'}); s.update();
+  assert.equal(s.offer().availability, undefined);
+  s.status.paymentMode = 'live'; s.setReady(false); s.update();
+  assert.equal(s.offer().availability, undefined);
+  s.setReady(true); s.current.priceCents = 3750; s.update();
+  assert.equal(s.offer().price, '37.50');
+  assert.equal(s.offer().availability, 'https://schema.org/InStock');
+  s.current.purchasable = false; s.update();
+  assert.equal(s.offer().availability, 'https://schema.org/OutOfStock');
+});
+
+test('the Canoe offer describes one complete three-coin lot at the lot price', async () => {
+  const lot = products.find(p => p.id === 'coin-006');
+  const item = metadataFor(lot)['@graph'].find(p => p['@type'] === 'Product');
+  assert.equal(item.offers.price, '99.95');
+  assert.match(item.description, /Three .*one shared presentation folder/);
+  assert.equal(item.additionalProperty.find(p => p.name === 'Coins per purchase quantity').value, 3);
+  assert.ok(item.image[0].contentUrl.endsWith('01-three-coins-photo.jpg'));
+});
