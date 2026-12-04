@@ -1176,13 +1176,60 @@
       "faceValueCadPerCoin": 1,
       "grade": null,
       "includes": "One unopened 1996 John McIntosh silver dollar with its original sleeve.",
-      "images": [],
+      "images": [
+        {
+          "src": "assets/product-016/01-mcintosh-reverse-photobox-20261204.png",
+          "thumbnail": "assets/product-016/01-mcintosh-reverse-photobox-20261204.png",
+          "alt": "John McIntosh apple design",
+          "sourceWidth": 440,
+          "sourceHeight": 440,
+          "viewBox": [
+            0,
+            0,
+            440,
+            440
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        },
+        {
+          "src": "assets/product-016/02-elizabeth-portrait-photobox-20261204.png",
+          "thumbnail": "assets/product-016/02-elizabeth-portrait-photobox-20261204.png",
+          "alt": "Queen Elizabeth II portrait",
+          "sourceWidth": 440,
+          "sourceHeight": 440,
+          "viewBox": [
+            0,
+            0,
+            440,
+            440
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        },
+        {
+          "src": "assets/product-016/03-display-stand-photobox-20261204.png",
+          "thumbnail": "assets/product-016/03-display-stand-photobox-20261204.png",
+          "alt": "Coin and protective case on a display stand",
+          "sourceWidth": 390,
+          "sourceHeight": 615,
+          "viewBox": [
+            0,
+            0,
+            390,
+            615
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        }
+      ],
       "specificationSource": "https://www.mint.ca/en/shop/coins/pre-2010/$1---sterling-silver-coin-the-200th-anniversary-of-john-mcintosh-1996",
       "mintProductNumber": "1225",
       "shippingIncluded": true,
       "shippingCountries": [
         "CA"
-      ]
+      ],
+      "coverImage": 0
     }
   ]
 }

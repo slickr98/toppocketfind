@@ -1,6 +1,13 @@
 # Top Pocket Find — project handoff
 Updated 2026-12-04. Read this before continuing work. This handoff preserves decisions from the product-listing chat; confirm current source and stock before future edits.
 
+## McIntosh actual-item photographs (2026-12-04)
+- Rick requested the last three-photo update under the authorized crop, straighten and publish workflow, for coin-016: the 1996 John McIntosh sterling silver dollar.
+- Added apple/McIntosh reverse (440×440), Queen Elizabeth II portrait (440×440) and complete display stand (390×615), in that order. Measured and leveled case edges with rotations and crops using original pixels and bicubic interpolation. The stand view retains the photographed silver reflections; no tonal or condition alterations. Assets under assets/product-016: 01-mcintosh-reverse-photobox-20261204.png, 02-elizabeth-portrait-photobox-20261204.png, 03-display-stand-photobox-20261204.png.
+- Replaced homepage and listing photo placeholders with the new cover, three-image gallery, thumbnails and enlarged views. Updated photo-related wording; preserved prices, quantities, coming-soon status, existing unopened/sleeve description and all other products. Stand is a photographic prop.
+- All ten upcoming silver-dollar listings, coin-007 through coin-016, now have three actual-item photos each. Photography is complete for this batch; pricing, condition/finish review, quantities and explicit stock activation remain separate work.
+- Final photos saved in Workspace: https://drive.google.com/drive/folders/14r927jErM4qOgEG7kkC6icN4Izm-eajG . No spend or revenue.
+
 ## Stanley Cup actual-item photographs (2026-12-04)
 - Rick requested the next three-photo update under the authorized crop, straighten and publish workflow, for coin-015: the 1993 Stanley Cup Centennial sterling silver dollar.
 - Added hockey/Stanley Cup reverse (530×530), Queen Elizabeth II portrait (530×530) and complete display stand (430×590), in that order. Measured and leveled case edges with small rotations and crops using original pixels and bicubic interpolation. Coin and case details retained. Assets under assets/product-015: 01-stanley-cup-reverse-photobox-20261204.png, 02-elizabeth-portrait-photobox-20261204.png, 03-display-stand-photobox-20261204.png.
