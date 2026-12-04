@@ -100,7 +100,7 @@ Specifications describe the Mint's proof issues; verify the actual items' finish
 The original six entries and their live quantities were preserved. The 1982 listing remains unchanged.
 
 ## Current position
-Nine purchasable coin listings and seven coming-soon silver-dollar previews are published at https://www.toppocketfind.ca/.
+Ten purchasable coin listings and six coming-soon silver-dollar previews are published at https://www.toppocketfind.ca/.
 GitHub: slickr98/toppocketfind, main. GitHub Pages frontend; Flask backend on Render at https://tpf-api.onrender.com. Preserve existing hosting and design.
 
 ## Anonymous traffic reporting (2026-11-23)
@@ -185,3 +185,9 @@ Rick approved spelling out “Twenty Dollar” in the six $20 coin listing title
 - Catalog, collection card, product metadata, purchase controls and included/condition copy reflect activation, retaining protective-case/original-sleeve/light-wear wording and all photographs. coin-010 through coin-016 remain coming soon. Other prices and stock must be preserved.
 - This existing production id needs its explicit live stock update from 0 to 2 after a reservation check, followed by backend refresh to load the approved price. Catalog edits outside Render's server root do not auto-deploy. Do not reset stock from this historical note after sales.
 - Verification covers all three individually sold silver dollars, approved server prices, two-coin stock limits and included Canadian shipping with mocked Stripe calls. No actual purchase is used for testing.
+
+## National Parks Centennial activation (2026-12-04)
+- Rick approved coin-010 (1985 National Parks Centennial) at CAD35 per coin, quantity 2, sold individually with shipping included within Canada. His supplied comparable fixed-price sales total CAD34.95 and CAD35.49 delivered; condition/packaging can differ. Best Offer amounts were not assumed to be confirmed transaction prices.
+- Catalog, collection card, metadata, purchase controls and included/condition copy reflect activation. Protective case, original sleeve and possible light sleeve wear remain disclosed; no grade assigned. All photographs retained. coin-011 through coin-016 remain coming soon; preserve other prices and live stock.
+- This existing production id needs an explicit live stock update from 0 to 2 after checking reservations, followed by backend refresh to load CAD3500 cents. Catalog edits outside Render's server root do not auto-deploy. Do not reset stock from this historical note after sales.
+- Verification covers the four activated commemorative silver dollars, their approved server prices, two-coin limits and included Canadian shipping using mocked Stripe calls. No actual purchase is used for testing.
