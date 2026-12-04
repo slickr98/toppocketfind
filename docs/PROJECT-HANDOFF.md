@@ -1,6 +1,12 @@
 # Top Pocket Find — project handoff
 Updated 2026-12-04. Read this before continuing work. This handoff preserves decisions from the product-listing chat; confirm current source and stock before future edits.
 
+## Saint-Maurice Ironworks actual-item photographs (2026-12-04)
+- Rick requested the next three-photo update under the authorized crop, straighten and publish workflow, for coin-013: the 1988 Saint-Maurice Ironworks silver dollar.
+- Added blacksmith/Ironworks reverse (500×500), Queen Elizabeth II portrait (516×516) and complete display stand (440×490), in that order. Measured and leveled case edges with small rotations and crops using original pixels and bicubic interpolation. Coin and case details retained. Assets under assets/product-013: 01-ironworks-reverse-photobox-20261204.png, 02-elizabeth-portrait-photobox-20261204.png, 03-display-stand-photobox-20261204.png.
+- Replaced homepage and listing photo placeholders with the new cover, three-image gallery, thumbnails and enlarged views. Updated photo-related wording; preserved prices, stock, coming-soon status, existing unopened/sleeve description and all other products. Stand is a photographic prop.
+- Final photos saved in Workspace: https://drive.google.com/drive/folders/1lBUHp9PRHgjR1GOoTKfhXbRBAeC6VKEj . No spend or revenue. Condition/price review and activation remain separate future decisions.
+
 ## John Davis actual-item photographs (2026-12-04)
 - Rick requested the next three-photo update under the authorized crop, straighten and publish workflow, for coin-012: the 1987 John Davis silver dollar.
 - Added ship/Davis Strait reverse (570×570), Queen Elizabeth II portrait (570×570) and complete display stand (440×480), in that order. Measured and leveled case edges with small rotations and crops using original pixels and bicubic interpolation. Assets under assets/product-012: 01-john-davis-reverse-photobox-20261204.png, 02-elizabeth-portrait-photobox-20261204.png, 03-display-stand-photobox-20261204.png.

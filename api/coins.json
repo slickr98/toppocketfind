@@ -960,13 +960,60 @@
       "faceValueCadPerCoin": 1,
       "grade": null,
       "includes": "One unopened 1988 Saint-Maurice Ironworks silver dollar with its original sleeve.",
-      "images": [],
+      "images": [
+        {
+          "src": "assets/product-013/01-ironworks-reverse-photobox-20261204.png",
+          "thumbnail": "assets/product-013/01-ironworks-reverse-photobox-20261204.png",
+          "alt": "Saint-Maurice Ironworks design",
+          "sourceWidth": 500,
+          "sourceHeight": 500,
+          "viewBox": [
+            0,
+            0,
+            500,
+            500
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        },
+        {
+          "src": "assets/product-013/02-elizabeth-portrait-photobox-20261204.png",
+          "thumbnail": "assets/product-013/02-elizabeth-portrait-photobox-20261204.png",
+          "alt": "Queen Elizabeth II portrait",
+          "sourceWidth": 516,
+          "sourceHeight": 516,
+          "viewBox": [
+            0,
+            0,
+            516,
+            516
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        },
+        {
+          "src": "assets/product-013/03-display-stand-photobox-20261204.png",
+          "thumbnail": "assets/product-013/03-display-stand-photobox-20261204.png",
+          "alt": "Coin and protective case on a display stand",
+          "sourceWidth": 440,
+          "sourceHeight": 490,
+          "viewBox": [
+            0,
+            0,
+            440,
+            490
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        }
+      ],
       "specificationSource": "https://www.mint.ca/en-us/shopping/archives/pre-2010/$1---silver-coin-saint-maurice-ironworks-1988",
       "mintProductNumber": "1216",
       "shippingIncluded": true,
       "shippingCountries": [
         "CA"
-      ]
+      ],
+      "coverImage": 0
     },
     {
       "id": "coin-014",
