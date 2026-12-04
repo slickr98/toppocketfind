@@ -100,7 +100,7 @@ Specifications describe the Mint's proof issues; verify the actual items' finish
 The original six entries and their live quantities were preserved. The 1982 listing remains unchanged.
 
 ## Current position
-Six reviewed coin listings and ten coming-soon silver-dollar previews are published at https://www.toppocketfind.ca/.
+Seven purchasable coin listings and nine coming-soon silver-dollar previews are published at https://www.toppocketfind.ca/.
 GitHub: slickr98/toppocketfind, main. GitHub Pages frontend; Flask backend on Render at https://tpf-api.onrender.com. Preserve existing hosting and design.
 
 ## Anonymous traffic reporting (2026-11-23)
@@ -164,3 +164,9 @@ Start with this file, current catalog and live stock. Products 1–6 are reviewe
 
 ## Denomination title wording (2026-11-23)
 Rick approved spelling out “Twenty Dollar” in the six $20 coin listing titles. Homepage cards, product headings/page titles/breadcrumbs and catalog/cart names use that wording. Numeric face values remain $20 CAD per coin in specifications. Silver-dollar listings retain “Silver Dollar.” Prices, quantities and product URLs are unchanged.
+
+## Silver-dollar wording and Regina activation (2026-12-04)
+- Rick approved matching coin-008 through coin-016 to Regina's protective-case/original-sleeve wording, including light sleeve wear and no third-party grade; removed unsupported unopened claims. Historical introductions and photo galleries retained. These nine remain coming soon, with no price and no purchase availability.
+- Rick approved publishing coin-007 (1982 Regina Centennial) at CAD42.50 per coin, two individually purchasable coins, shipping included within Canada. Catalog seed quantity is 2; production stock must be updated explicitly for this existing id. Preserve live stock after purchases; do not reset from this note.
+- Regina's purchase copy, collection card, metadata and condition sections reflect availability. One selected quantity means one coin in a protective case with its original sleeve.
+- Verification includes cart stock limits and server-authoritative CAD42.50 pricing/free Canadian shipping with mocked Stripe calls; no real purchase is used for testing.

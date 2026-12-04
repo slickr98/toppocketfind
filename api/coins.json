@@ -517,11 +517,11 @@
       "slug": "1982-regina-centennial-silver-dollar",
       "title": "1982 $1 Regina Centennial Silver Dollar",
       "url": "products/1982-regina-centennial-silver-dollar.html",
-      "status": "coming-soon",
+      "status": "available",
       "currency": "CAD",
-      "priceCents": null,
-      "purchasable": false,
-      "quantityAvailable": 0,
+      "priceCents": 4250,
+      "purchasable": true,
+      "quantityAvailable": 2,
       "coinCount": 1,
       "year": 1982,
       "mint": "Royal Canadian Mint",
@@ -599,7 +599,7 @@
       "composition": "50% silver, 50% copper",
       "faceValueCadPerCoin": 1,
       "grade": null,
-      "includes": "One unopened 1983 World University Games silver dollar with its original sleeve.",
+      "includes": "One 1983 World University Games silver dollar in a protective case with original sleeve. Sleeve may show light wear.",
       "images": [
         {
           "src": "assets/product-008/01-edmonton-reverse-photobox-20261203.png",
@@ -671,7 +671,7 @@
       "composition": "50% silver, 50% copper",
       "faceValueCadPerCoin": 1,
       "grade": null,
-      "includes": "One unopened 1984 Toronto 150th Anniversary silver dollar with its original sleeve.",
+      "includes": "One 1984 Toronto 150th Anniversary silver dollar in a protective case with original sleeve. Sleeve may show light wear.",
       "images": [
         {
           "src": "assets/product-009/01-toronto-reverse-photobox-20261203.png",
@@ -743,7 +743,7 @@
       "composition": "50% silver, 50% copper",
       "faceValueCadPerCoin": 1,
       "grade": null,
-      "includes": "One unopened 1985 National Parks Centennial silver dollar with its original sleeve.",
+      "includes": "One 1985 National Parks Centennial silver dollar in a protective case with original sleeve. Sleeve may show light wear.",
       "images": [
         {
           "src": "assets/product-010/01-national-parks-reverse-photobox-20261203.png",
@@ -815,7 +815,7 @@
       "composition": "50% silver, 50% copper",
       "faceValueCadPerCoin": 1,
       "grade": null,
-      "includes": "One unopened 1986 Vancouver Centennial silver dollar with its original sleeve.",
+      "includes": "One 1986 Vancouver Centennial silver dollar in a protective case with original sleeve. Sleeve may show light wear.",
       "images": [
         {
           "src": "assets/product-011/01-vancouver-reverse-photobox-20261204.png",
@@ -887,7 +887,7 @@
       "composition": "50% silver, 50% copper",
       "faceValueCadPerCoin": 1,
       "grade": null,
-      "includes": "One unopened 1987 John Davis silver dollar with its original sleeve.",
+      "includes": "One 1987 John Davis silver dollar in a protective case with original sleeve. Sleeve may show light wear.",
       "images": [
         {
           "src": "assets/product-012/01-john-davis-reverse-photobox-20261204.png",
@@ -959,7 +959,7 @@
       "composition": "50% silver, 50% copper",
       "faceValueCadPerCoin": 1,
       "grade": null,
-      "includes": "One unopened 1988 Saint-Maurice Ironworks silver dollar with its original sleeve.",
+      "includes": "One 1988 Saint-Maurice Ironworks silver dollar in a protective case with original sleeve. Sleeve may show light wear.",
       "images": [
         {
           "src": "assets/product-013/01-ironworks-reverse-photobox-20261204.png",
@@ -1031,7 +1031,7 @@
       "composition": "92.5% silver, 7.5% copper",
       "faceValueCadPerCoin": 1,
       "grade": null,
-      "includes": "One unopened 1992 Kingston to York Stagecoach silver dollar with its original sleeve.",
+      "includes": "One 1992 Kingston to York Stagecoach silver dollar in a protective case with original sleeve. Sleeve may show light wear.",
       "images": [
         {
           "src": "assets/product-014/01-stagecoach-reverse-photobox-20261204.png",
@@ -1103,7 +1103,7 @@
       "composition": "92.5% silver, 7.5% copper",
       "faceValueCadPerCoin": 1,
       "grade": null,
-      "includes": "One unopened 1993 Stanley Cup Centennial silver dollar with its original sleeve.",
+      "includes": "One 1993 Stanley Cup Centennial silver dollar in a protective case with original sleeve. Sleeve may show light wear.",
       "images": [
         {
           "src": "assets/product-015/01-stanley-cup-reverse-photobox-20261204.png",
@@ -1175,7 +1175,7 @@
       "composition": "92.5% silver, 7.5% copper",
       "faceValueCadPerCoin": 1,
       "grade": null,
-      "includes": "One unopened 1996 John McIntosh silver dollar with its original sleeve.",
+      "includes": "One 1996 John McIntosh silver dollar in a protective case with original sleeve. Sleeve may show light wear.",
       "images": [
         {
           "src": "assets/product-016/01-mcintosh-reverse-photobox-20261204.png",
