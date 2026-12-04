@@ -1,6 +1,12 @@
 # Top Pocket Find — project handoff
 Updated 2026-12-03. Read this before continuing work. This handoff preserves decisions from the product-listing chat; confirm current source and stock before future edits.
 
+## Toronto actual-item photographs (2026-12-03)
+- Rick authorized cropping, straightening and publishing three photographs for coin-009, the 1984 Toronto 150th Anniversary silver dollar.
+- Replaced photo placeholders with reverse (490×490), Queen Elizabeth II portrait (311×311) and display stand (440×590), in that order. Case top edges measured and leveled using original photograph pixels and bicubic rotation; complete stand retained. Assets: assets/product-009/01-toronto-reverse-photobox-20261203.png, 02-elizabeth-portrait-photobox-20261203.png, 03-display-stand-photobox-20261203.png.
+- Updated catalog, homepage cover, product gallery, thumbnails, enlarged viewer and photo-related copy. Existing unopened/sleeve description, prices, quantities and coming-soon availability retained. Stand is a photographic prop, not an added purchase inclusion.
+- Final photos saved in Workspace: https://drive.google.com/drive/folders/1sqvD9Mxs8fOaI_XnXofkJloNMs-zrXzx . No spend or revenue. Review condition and price separately before activation.
+
 ## Edmonton photos and Regina alignment (2026-12-03)
 - Rick authorized publishing three new actual-item photos for coin-008, the 1983 World University Games silver dollar, and correcting the Regina cover alignment.
 - Regina cover reprocessed from the original upload with its holder’s top edge level, replacing the slightly clockwise previous version. New asset: assets/product-007/01-regina-reverse-photobox-20261203-v2.png (530×530), used on homepage, catalog, gallery and enlarged view. Earlier asset retained.

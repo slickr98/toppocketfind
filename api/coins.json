@@ -672,13 +672,60 @@
       "faceValueCadPerCoin": 1,
       "grade": null,
       "includes": "One unopened 1984 Toronto 150th Anniversary silver dollar with its original sleeve.",
-      "images": [],
+      "images": [
+        {
+          "src": "assets/product-009/01-toronto-reverse-photobox-20261203.png",
+          "thumbnail": "assets/product-009/01-toronto-reverse-photobox-20261203.png",
+          "alt": "Toronto 150th Anniversary design",
+          "sourceWidth": 490,
+          "sourceHeight": 490,
+          "viewBox": [
+            0,
+            0,
+            490,
+            490
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        },
+        {
+          "src": "assets/product-009/02-elizabeth-portrait-photobox-20261203.png",
+          "thumbnail": "assets/product-009/02-elizabeth-portrait-photobox-20261203.png",
+          "alt": "Queen Elizabeth II portrait",
+          "sourceWidth": 311,
+          "sourceHeight": 311,
+          "viewBox": [
+            0,
+            0,
+            311,
+            311
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        },
+        {
+          "src": "assets/product-009/03-display-stand-photobox-20261203.png",
+          "thumbnail": "assets/product-009/03-display-stand-photobox-20261203.png",
+          "alt": "Coin and protective case on a display stand",
+          "sourceWidth": 440,
+          "sourceHeight": 590,
+          "viewBox": [
+            0,
+            0,
+            440,
+            590
+          ],
+          "transform": "",
+          "kind": "coin-photo"
+        }
+      ],
       "specificationSource": "https://www.mint.ca/en/shop/coins/pre-2010/$1---silver-coin-toronto-sesquicentennial-1984",
       "mintProductNumber": "1218",
       "shippingIncluded": true,
       "shippingCountries": [
         "CA"
-      ]
+      ],
+      "coverImage": 0
     },
     {
       "id": "coin-010",
