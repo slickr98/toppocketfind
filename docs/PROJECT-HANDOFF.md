@@ -1,5 +1,12 @@
 # Top Pocket Find — project handoff
-Updated 2026-11-25. Read this before continuing work. This handoff preserves decisions from the product-listing chat; confirm current source and stock before future edits.
+Updated 2026-12-03. Read this before continuing work. This handoff preserves decisions from the product-listing chat; confirm current source and stock before future edits.
+
+## Photo box gallery refresh (2026-12-03)
+- Rick authorized cropping, rotating and adding his three new actual-item photos to TPF: latest reverse close-up (upload 021840), Queen Elizabeth II portrait (022839), and display stand (022529).
+- These supersede the older Regina gallery photos. New files: 01-regina-reverse-photobox-20261203.png (530×530), 02-elizabeth-portrait-photobox-20261203.png (520×520), 03-display-stand-photobox-20261203.png (480×480), all under assets/product-007. Cropped and straightened with bicubic rotation only; original photo appearance and coin detail retained. Earlier assets remain available in Git history and the repository.
+- Rick explicitly approved publishing these photographs through the public slickr98/toppocketfind GitHub repository. Catalog, homepage cover, gallery, thumbnails and lightbox reference the three new photos in that order. Full processed files also saved in Workspace: https://drive.google.com/drive/folders/1F3IGoFnj1U65ZAUn2Au4Z1pu17wA8D_s .
+- Display stand is a photographic prop; its inclusion with the purchase was not specified. Product contents remain the coin, protective case and original sleeve.
+- Regina remains coming-soon; price, purchase availability, quantities and all other listings remain unchanged. No spend or revenue associated with this update.
 
 ## Regina photographs and packaging (2026-11-25)
 - Rick approved replacing the generated previews with his original photographs and removing AI/edited-preview/black-and-white labels. The first two gallery images show actual photographed detail, with only case-corner straightening/cropping using bicubic interpolation. Rick subsequently preferred both sides in black and white; the reverse now uses his own earlier greyscale upload (151356), not generated artwork. No generative imagery is used on this listing or homepage card.

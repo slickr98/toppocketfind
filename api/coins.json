@@ -531,46 +531,46 @@
       "includes": "One 1982 Regina Centennial silver dollar in a protective case with original sleeve. Sleeve may show light wear.",
       "images": [
         {
-          "src": "assets/product-007/01-regina-reverse-bw-photo.png",
-          "thumbnail": "assets/product-007/01-regina-reverse-bw-photo.png",
+          "src": "assets/product-007/01-regina-reverse-photobox-20261203.png",
+          "thumbnail": "assets/product-007/01-regina-reverse-photobox-20261203.png",
           "alt": "Regina Centennial design",
-          "sourceWidth": 560,
-          "sourceHeight": 560,
+          "sourceWidth": 530,
+          "sourceHeight": 530,
           "viewBox": [
             0,
             0,
-            560,
-            560
+            530,
+            530
           ],
           "transform": "",
           "kind": "coin-photo"
         },
         {
-          "src": "assets/product-007/02-elizabeth-portrait-photo.png",
-          "thumbnail": "assets/product-007/02-elizabeth-portrait-photo.png",
+          "src": "assets/product-007/02-elizabeth-portrait-photobox-20261203.png",
+          "thumbnail": "assets/product-007/02-elizabeth-portrait-photobox-20261203.png",
           "alt": "Queen Elizabeth II portrait",
-          "sourceWidth": 400,
-          "sourceHeight": 400,
+          "sourceWidth": 520,
+          "sourceHeight": 520,
           "viewBox": [
             0,
             0,
-            400,
-            400
+            520,
+            520
           ],
           "transform": "",
           "kind": "coin-photo"
         },
         {
-          "src": "assets/product-007/03-case-angle-photo.png",
-          "thumbnail": "assets/product-007/03-case-angle-photo.png",
-          "alt": "Angled view of the coin and protective case",
-          "sourceWidth": 497,
-          "sourceHeight": 452,
+          "src": "assets/product-007/03-display-stand-photobox-20261203.png",
+          "thumbnail": "assets/product-007/03-display-stand-photobox-20261203.png",
+          "alt": "Coin and protective case on a display stand",
+          "sourceWidth": 480,
+          "sourceHeight": 480,
           "viewBox": [
-            31,
-            28,
-            454,
-            410
+            0,
+            0,
+            480,
+            480
           ],
           "transform": "",
           "kind": "coin-photo"
