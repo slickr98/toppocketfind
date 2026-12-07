@@ -1252,7 +1252,7 @@
         {
           "src": "assets/product-017/01-millennium-collection-background-cleaned.png",
           "thumbnail": "assets/product-017/01-millennium-collection-background-cleaned.png",
-          "alt": "1999 Millennium 12-coin collection in its oval presentation holder — background cleaned",
+          "alt": "1999 Millennium 12-coin collection in its oval presentation holder",
           "sourceWidth": 1462,
           "sourceHeight": 1076,
           "viewBox": [
@@ -1267,7 +1267,7 @@
         {
           "src": "assets/product-017/02-winter-packaging-background-cleaned.png",
           "thumbnail": "assets/product-017/02-winter-packaging-background-cleaned.png",
-          "alt": "Winter-scene outer packaging — background cleaned",
+          "alt": "Winter-scene outer packaging",
           "sourceWidth": 1445,
           "sourceHeight": 1088,
           "viewBox": [
@@ -1280,34 +1280,124 @@
           "kind": "packaging"
         },
         {
-          "src": "assets/product-017/03-millennium-collection-original.png",
-          "thumbnail": "assets/product-017/03-millennium-collection-original.png",
-          "alt": "Original unedited photo of the twelve quarters and presentation holder",
-          "sourceWidth": 1088,
-          "sourceHeight": 801,
+          "src": "assets/product-017/03-january-and-millennium-quarter-detail.png",
+          "thumbnail": "assets/product-017/03-january-and-millennium-quarter-detail.png",
+          "alt": "January quarter and Millennium maple leaf design",
+          "sourceWidth": 614,
+          "sourceHeight": 830,
           "viewBox": [
             0,
             0,
-            1088,
-            801
+            830,
+            614
           ],
-          "transform": "",
-          "kind": "lot-photo"
+          "transform": "translate(0 614) rotate(-90)",
+          "kind": "coin-detail"
         },
         {
-          "src": "assets/product-017/04-winter-packaging-original.png",
-          "thumbnail": "assets/product-017/04-winter-packaging-original.png",
-          "alt": "Original unedited photo of the winter-scene packaging, showing surface and edge wear",
-          "sourceWidth": 1109,
-          "sourceHeight": 835,
+          "src": "assets/product-017/04-february-and-march-quarter-details.png",
+          "thumbnail": "assets/product-017/04-february-and-march-quarter-details.png",
+          "alt": "February and March quarter designs",
+          "sourceWidth": 612,
+          "sourceHeight": 837,
           "viewBox": [
             0,
             0,
-            1109,
-            835
+            837,
+            612
+          ],
+          "transform": "translate(0 612) rotate(-90)",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-017/05-april-and-may-quarter-details.png",
+          "thumbnail": "assets/product-017/05-april-and-may-quarter-details.png",
+          "alt": "April and May quarter designs",
+          "sourceWidth": 610,
+          "sourceHeight": 828,
+          "viewBox": [
+            0,
+            0,
+            828,
+            610
+          ],
+          "transform": "translate(0 610) rotate(-90)",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-017/06-may-and-june-quarter-details.png",
+          "thumbnail": "assets/product-017/06-may-and-june-quarter-details.png",
+          "alt": "May and June quarter designs",
+          "sourceWidth": 624,
+          "sourceHeight": 838,
+          "viewBox": [
+            0,
+            0,
+            838,
+            624
+          ],
+          "transform": "translate(0 624) rotate(-90)",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-017/07-july-and-august-quarter-details.png",
+          "thumbnail": "assets/product-017/07-july-and-august-quarter-details.png",
+          "alt": "July and August quarter designs",
+          "sourceWidth": 622,
+          "sourceHeight": 832,
+          "viewBox": [
+            0,
+            0,
+            832,
+            622
+          ],
+          "transform": "translate(0 622) rotate(-90)",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-017/08-september-and-october-quarter-details.png",
+          "thumbnail": "assets/product-017/08-september-and-october-quarter-details.png",
+          "alt": "September and October quarter designs",
+          "sourceWidth": 622,
+          "sourceHeight": 833,
+          "viewBox": [
+            0,
+            0,
+            622,
+            833
           ],
           "transform": "",
-          "kind": "packaging"
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-017/09-november-and-december-quarter-details.png",
+          "thumbnail": "assets/product-017/09-november-and-december-quarter-details.png",
+          "alt": "November and December quarter designs",
+          "sourceWidth": 621,
+          "sourceHeight": 830,
+          "viewBox": [
+            0,
+            0,
+            830,
+            621
+          ],
+          "transform": "translate(0 621) rotate(-90)",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-017/10-royal-canadian-mint-emblem-detail.png",
+          "thumbnail": "assets/product-017/10-royal-canadian-mint-emblem-detail.png",
+          "alt": "Royal Canadian Mint emblem and 1999 presentation-holder detail",
+          "sourceWidth": 619,
+          "sourceHeight": 833,
+          "viewBox": [
+            0,
+            0,
+            833,
+            619
+          ],
+          "transform": "translate(0 619) rotate(-90)",
+          "kind": "coin-detail"
         }
       ],
       "coverImage": 0,
