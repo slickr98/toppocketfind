@@ -1507,6 +1507,91 @@
       "shippingCountries": [
         "CA"
       ]
+    },
+    {
+      "id": "coin-019",
+      "slug": "1999-juan-perez-225th-anniversary-proof-silver-dollar",
+      "title": "1999 Canadian Proof Silver Dollar – Voyage of Juan Pérez (225th Anniversary)",
+      "url": "products/1999-juan-perez-225th-anniversary-proof-silver-dollar.html",
+      "status": "coming-soon",
+      "currency": "CAD",
+      "priceCents": null,
+      "purchasable": false,
+      "quantityAvailable": 0,
+      "coinCount": 1,
+      "year": 1999,
+      "mint": "Royal Canadian Mint",
+      "composition": "Sterling silver",
+      "faceValueCadPerCoin": 1,
+      "grade": null,
+      "includes": "One 1999 Canadian Juan Pérez 225th Anniversary silver dollar in its protective capsule, with the illustrated presentation packaging shown. Packaging shows handling and edge wear. Display stand not included.",
+      "images": [
+        {
+          "src": "assets/product-019/01-juan-perez-packaging.png",
+          "thumbnail": "assets/product-019/01-juan-perez-packaging.png",
+          "alt": "1999 Juan Pérez silver dollar — illustrated outer packaging",
+          "sourceWidth": 514,
+          "sourceHeight": 541,
+          "viewBox": [
+            0,
+            0,
+            514,
+            541
+          ],
+          "transform": "",
+          "kind": "packaging"
+        },
+        {
+          "src": "assets/product-019/02-juan-perez-open-packaging.png",
+          "thumbnail": "assets/product-019/02-juan-perez-open-packaging.png",
+          "alt": "Open presentation packaging with the coin in its protective capsule",
+          "sourceWidth": 536,
+          "sourceHeight": 678,
+          "viewBox": [
+            0,
+            0,
+            536,
+            678
+          ],
+          "transform": "",
+          "kind": "presentation"
+        },
+        {
+          "src": "assets/product-019/03-juan-perez-reverse.png",
+          "thumbnail": "assets/product-019/03-juan-perez-reverse.png",
+          "alt": "Juan Pérez voyage design with ship, canoe and 1774–1999 dates",
+          "sourceWidth": 525,
+          "sourceHeight": 624,
+          "viewBox": [
+            0,
+            0,
+            525,
+            624
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-019/04-elizabeth-portrait.png",
+          "thumbnail": "assets/product-019/04-elizabeth-portrait.png",
+          "alt": "Elizabeth II portrait photographed through the protective capsule",
+          "sourceWidth": 537,
+          "sourceHeight": 596,
+          "viewBox": [
+            0,
+            0,
+            537,
+            596
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        }
+      ],
+      "coverImage": 0,
+      "shippingIncluded": true,
+      "shippingCountries": [
+        "CA"
+      ]
     }
   ]
 }
