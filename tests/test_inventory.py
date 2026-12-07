@@ -104,7 +104,7 @@ class CheckoutTests(unittest.TestCase):
 
     def test_coming_soon_coin_cannot_start_checkout(self):
         upcoming = [row for row in backend.CATALOG.values() if row.get('status') == 'coming-soon']
-        self.assertEqual([row['id'] for row in upcoming], ['coin-020'])
+        self.assertEqual([row['id'] for row in upcoming], [])
         upcoming.append(dict(backend.CATALOG['coin-016'], status='coming-soon', purchasable=False, quantityAvailable=0, priceCents=None))
         for row in upcoming:
             with self.subTest(item=row['id']), patch.dict(backend.CATALOG, {row['id']: row}):
@@ -181,6 +181,31 @@ class CheckoutTests(unittest.TestCase):
         self.assertEqual(params['shipping_address_collection']['allowed_countries'], ['CA'])
         self.assertEqual(params['shipping_options'][0]['shipping_rate_data']['fixed_amount']['amount'], 0)
         self.assertEqual(self.sessions['cs_test_1']['amount_total'], 8495)
+        after = self.new_store().quantities()
+        self.assertEqual(after[product_id], 0)
+        self.assertEqual({k:v for k,v in before.items() if k != product_id},
+                         {k:v for k,v in after.items() if k != product_id})
+        self.assertEqual(self.client.post('/create-checkout-session', json={
+            'items': [{'id': product_id, 'qty': 1}]}).status_code, 409)
+
+    def test_royal_visit_medals_use_unit_price_and_two_item_cap(self):
+        product_id = 'coin-020'
+        self.assertEqual(backend.CATALOG[product_id]['coinCount'], 1)
+        self.assertEqual(backend.CATALOG[product_id]['itemType'], 'Commemorative medal')
+        before = self.new_store().quantities()
+        self.assertEqual(before[product_id], 2)
+        self.assertEqual(self.client.post('/create-checkout-session', json={
+            'items': [{'id': product_id, 'qty': 3}]}).status_code, 400)
+        self.create_mock.assert_not_called()
+        response = self.client.post('/create-checkout-session', json={
+            'items': [{'id': product_id, 'qty': 2, 'priceCents': 1}]})
+        self.assertEqual(response.status_code, 200)
+        params = self.create_mock.call_args.kwargs
+        self.assertEqual(params['line_items'][0]['quantity'], 2)
+        self.assertEqual(params['line_items'][0]['price_data']['unit_amount'], 6995)
+        self.assertEqual(params['shipping_address_collection']['allowed_countries'], ['CA'])
+        self.assertEqual(params['shipping_options'][0]['shipping_rate_data']['fixed_amount']['amount'], 0)
+        self.assertEqual(self.sessions['cs_test_1']['amount_total'], 13990)
         after = self.new_store().quantities()
         self.assertEqual(after[product_id], 0)
         self.assertEqual({k:v for k,v in before.items() if k != product_id},
