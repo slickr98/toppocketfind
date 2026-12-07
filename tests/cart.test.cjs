@@ -63,7 +63,7 @@ test('unavailable backend never claims checkout is ready', async () => {
 
 test('coming-soon coins stay out of carts even when stock service reports stock', async () => {
   const catalogUpcoming = JSON.parse(fs.readFileSync('api/coins.json')).products.filter(row => row.status === 'coming-soon');
-  assert.deepEqual(catalogUpcoming.map(row => row.id), ['coin-017']);
+  assert.deepEqual(catalogUpcoming.map(row => row.id), []);
   const upcoming = [...catalogUpcoming, {...coin, id: 'preview-test', status: 'coming-soon', purchasable: false, quantityAvailable: 0, priceCents: null}];
   for (const row of upcoming) {
     assert.equal(row.purchasable, false);
@@ -81,6 +81,17 @@ test('coming-soon coins stay out of carts even when stock service reports stock'
   }
   shop.add(coin.id, 1);
   assert.equal(shop.get()[0].id, coin.id);
+});
+
+test('Millennium collection sells as one twelve-quarter unit at CAD24.95', async () => {
+  const product = JSON.parse(fs.readFileSync('api/coins.json')).products.find(row => row.id === 'coin-017');
+  const {shop} = await setup('[]', [product]);
+  assert.equal(product.coinCount, 12);
+  assert.throws(() => shop.add(product.id, 2));
+  shop.add(product.id, 1);
+  assert.equal(shop.get()[0].qty, 1);
+  assert.equal(shop.get()[0].priceCents, 2495);
+  assert.throws(() => shop.add(product.id, 1));
 });
 
 
