@@ -1592,6 +1592,91 @@
       "shippingCountries": [
         "CA"
       ]
+    },
+    {
+      "id": "coin-020",
+      "slug": "1983-canada-royal-visit-charles-diana-silver-medal",
+      "title": "1983 Canada Royal Visit – Sterling Silver Commemorative Medal – Charles & Diana",
+      "url": "products/1983-canada-royal-visit-charles-diana-silver-medal.html",
+      "status": "coming-soon",
+      "currency": "CAD",
+      "priceCents": null,
+      "purchasable": false,
+      "quantityAvailable": 0,
+      "coinCount": 1,
+      "year": 1983,
+      "mint": "Royal Canadian Mint",
+      "composition": "Reported .925 sterling silver; verification pending",
+      "grade": null,
+      "includes": "One 1983 Charles and Diana Royal Visit commemorative medal in its protective capsule, with the presentation case and Royal Canadian Mint outer sleeve shown. Case and sleeve show age and handling wear.",
+      "images": [
+        {
+          "src": "assets/product-020/01-royal-visit-open-case.png",
+          "thumbnail": "assets/product-020/01-royal-visit-open-case.png",
+          "alt": "1983 Royal Visit medal in its open presentation case",
+          "sourceWidth": 592,
+          "sourceHeight": 707,
+          "viewBox": [
+            0,
+            0,
+            592,
+            707
+          ],
+          "transform": "",
+          "kind": "presentation"
+        },
+        {
+          "src": "assets/product-020/02-royal-mint-outer-sleeve.png",
+          "thumbnail": "assets/product-020/02-royal-mint-outer-sleeve.png",
+          "alt": "Royal Canadian Mint outer sleeve and presentation case",
+          "sourceWidth": 595,
+          "sourceHeight": 669,
+          "viewBox": [
+            0,
+            0,
+            595,
+            669
+          ],
+          "transform": "",
+          "kind": "packaging"
+        },
+        {
+          "src": "assets/product-020/03-charles-diana-portraits.png",
+          "thumbnail": "assets/product-020/03-charles-diana-portraits.png",
+          "alt": "Charles and Diana — Prince and Princess of Wales portraits",
+          "sourceWidth": 816,
+          "sourceHeight": 773,
+          "viewBox": [
+            0,
+            0,
+            773,
+            816
+          ],
+          "transform": "translate(0 816) rotate(-90)",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-020/04-canada-arms-june-1983.png",
+          "thumbnail": "assets/product-020/04-canada-arms-june-1983.png",
+          "alt": "Canadian arms and bilingual June 1983 inscription",
+          "sourceWidth": 774,
+          "sourceHeight": 702,
+          "viewBox": [
+            0,
+            0,
+            702,
+            774
+          ],
+          "transform": "translate(0 774) rotate(-90)",
+          "kind": "coin-detail"
+        }
+      ],
+      "coverImage": 0,
+      "shippingIncluded": true,
+      "shippingCountries": [
+        "CA"
+      ],
+      "itemType": "Commemorative medal"
     }
   ]
 }
