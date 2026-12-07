@@ -26,6 +26,11 @@ async function setup(product = products[0]) {
 test('all static offers match checkout prices, represent actual photographs and avoid seed-stock claims', () => {
   for (const product of products) {
     const data = metadataFor(product);
+    if (!product.purchasable || product.priceCents === null) {
+      assert.equal(data['@graph'].some(p => p['@type'] === 'Product' || p.offers), false);
+      assert.equal(data['@graph'].some(p => p['@type'] === 'WebPage'), true);
+      continue;
+    }
     const item = data['@graph'].find(p => p['@type'] === 'Product');
     assert.equal(item.sku, product.id);
     assert.equal(item.offers.price, (product.priceCents / 100).toFixed(2));

@@ -63,8 +63,8 @@ test('unavailable backend never claims checkout is ready', async () => {
 
 test('coming-soon coins stay out of carts even when stock service reports stock', async () => {
   const catalogUpcoming = JSON.parse(fs.readFileSync('api/coins.json')).products.filter(row => row.status === 'coming-soon');
-  assert.deepEqual(catalogUpcoming.map(row => row.year), []);
-  const upcoming = [{...coin, id: 'preview-test', status: 'coming-soon', purchasable: false, quantityAvailable: 0, priceCents: null}];
+  assert.deepEqual(catalogUpcoming.map(row => row.id), ['coin-017']);
+  const upcoming = [...catalogUpcoming, {...coin, id: 'preview-test', status: 'coming-soon', purchasable: false, quantityAvailable: 0, priceCents: null}];
   for (const row of upcoming) {
     assert.equal(row.purchasable, false);
     assert.equal(row.quantityAvailable, 0);

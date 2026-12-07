@@ -61,7 +61,7 @@ def product_graph(p):
         "brand": {"@type": "Brand", "name": p["mint"]},
         "additionalProperty": [
             {"@type": "PropertyValue", "name": "Year", "value": p["year"]},
-            {"@type": "PropertyValue", "name": "Composition", "value": p["composition"]},
+            *([{"@type": "PropertyValue", "name": "Composition", "value": p["composition"]}] if p.get("composition") else []),
             {"@type": "PropertyValue", "name": "Coins per purchase quantity", "value": p["coinCount"]},
         ],
     }
@@ -88,6 +88,12 @@ def product_graph(p):
         {"@type": "ListItem", "position": 1, "name": "The coin collection", "item": BASE},
         {"@type": "ListItem", "position": 2, "name": p["title"], "item": url},
     ]}
+    # An unpriced preview is a web page, not an Offer for a free product. Avoid
+    # incomplete Product rich-result markup until the listing is ready for sale.
+    if "offers" not in product:
+        product = {"@type": "WebPage", "@id": url + "#webpage", "url": url,
+                   "name": p["title"], "description": p["includes"] + " Coming soon; not yet available to purchase.",
+                   "image": photo_objects(p)}
     return {"@context": SCHEMA, "@graph": [product, breadcrumb]}
 
 

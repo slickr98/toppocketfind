@@ -104,8 +104,8 @@ class CheckoutTests(unittest.TestCase):
 
     def test_coming_soon_coin_cannot_start_checkout(self):
         upcoming = [row for row in backend.CATALOG.values() if row.get('status') == 'coming-soon']
-        self.assertEqual(len(upcoming), 0)
-        upcoming = [dict(backend.CATALOG['coin-016'], status='coming-soon', purchasable=False, quantityAvailable=0, priceCents=None)]
+        self.assertEqual([row['id'] for row in upcoming], ['coin-017'])
+        upcoming.append(dict(backend.CATALOG['coin-016'], status='coming-soon', purchasable=False, quantityAvailable=0, priceCents=None))
         for row in upcoming:
             with self.subTest(item=row['id']), patch.dict(backend.CATALOG, {row['id']: row}):
                 self.assertEqual(row['quantityAvailable'], 0)

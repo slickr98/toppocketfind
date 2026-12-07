@@ -1230,6 +1230,91 @@
         "CA"
       ],
       "coverImage": 0
+    },
+    {
+      "id": "coin-017",
+      "slug": "1999-canadian-millennium-12-coin-quarter-collection",
+      "title": "1999 Canadian Millennium 12-coin quarter collection",
+      "url": "products/1999-canadian-millennium-12-coin-quarter-collection.html",
+      "status": "coming-soon",
+      "currency": "CAD",
+      "priceCents": null,
+      "purchasable": false,
+      "quantityAvailable": 0,
+      "coinCount": 12,
+      "year": 1999,
+      "mint": "Royal Canadian Mint",
+      "composition": null,
+      "faceValueCadPerCoin": 0.25,
+      "grade": null,
+      "includes": "Twelve 1999 Canadian Millennium quarters in the oval presentation holder, with the illustrated winter-scene outer packaging shown. Display stand not included.",
+      "images": [
+        {
+          "src": "assets/product-017/01-millennium-collection-background-cleaned.png",
+          "thumbnail": "assets/product-017/01-millennium-collection-background-cleaned.png",
+          "alt": "1999 Millennium 12-coin collection in its oval presentation holder — background cleaned",
+          "sourceWidth": 1462,
+          "sourceHeight": 1076,
+          "viewBox": [
+            0,
+            0,
+            1462,
+            1076
+          ],
+          "transform": "",
+          "kind": "lot-photo"
+        },
+        {
+          "src": "assets/product-017/02-winter-packaging-background-cleaned.png",
+          "thumbnail": "assets/product-017/02-winter-packaging-background-cleaned.png",
+          "alt": "Winter-scene outer packaging — background cleaned",
+          "sourceWidth": 1445,
+          "sourceHeight": 1088,
+          "viewBox": [
+            0,
+            0,
+            1445,
+            1088
+          ],
+          "transform": "",
+          "kind": "packaging"
+        },
+        {
+          "src": "assets/product-017/03-millennium-collection-original.png",
+          "thumbnail": "assets/product-017/03-millennium-collection-original.png",
+          "alt": "Original unedited photo of the twelve quarters and presentation holder",
+          "sourceWidth": 1088,
+          "sourceHeight": 801,
+          "viewBox": [
+            0,
+            0,
+            1088,
+            801
+          ],
+          "transform": "",
+          "kind": "lot-photo"
+        },
+        {
+          "src": "assets/product-017/04-winter-packaging-original.png",
+          "thumbnail": "assets/product-017/04-winter-packaging-original.png",
+          "alt": "Original unedited photo of the winter-scene packaging, showing surface and edge wear",
+          "sourceWidth": 1109,
+          "sourceHeight": 835,
+          "viewBox": [
+            0,
+            0,
+            1109,
+            835
+          ],
+          "transform": "",
+          "kind": "packaging"
+        }
+      ],
+      "coverImage": 0,
+      "shippingIncluded": true,
+      "shippingCountries": [
+        "CA"
+      ]
     }
   ]
 }
