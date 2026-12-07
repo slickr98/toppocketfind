@@ -1,6 +1,12 @@
 # Top Pocket Find — project handoff
 Updated 2026-12-07 (Atlantic). Read this before continuing work. This handoff preserves decisions from the product-listing chat; confirm current source and stock before future edits.
 
+## Juan Pérez silver dollar activated (2026-12-07)
+- Rick approved **CAD84.95**, quantity **ONE** and purchase activation for `coin-019`. One sale unit includes the 1999 Juan Pérez silver dollar in its protective capsule and photographed presentation packaging. Clear display stand excluded; shipping included within Canada. This supersedes the preview state below.
+- Catalog, collection card, product price/metadata/purchase controls and sale/condition copy updated. All four photographs, visible packaging-wear/capsule-reflection disclosures, no-grade wording and the other eighteen products remain unchanged. Removed coming-soon and future-condition-review promises. No new variety/error, rarity or specification claims.
+- Product/Offer/BreadcrumbList metadata regenerated at 8495 cents; static availability remains omitted until live stock is checked. Sitemap stays twenty page URLs. Future preview safeguards retained as scoped fixtures. Checks cover authoritative pricing despite a forged client price, quantity-two rejection, included Canadian shipping and prevention of a second reservation. No live payment used.
+- After confirmed backend catalog deployment, production coin-019 requires one guarded zero-to-one stock change with reservation checks and stock locks in application order; preserve every other stock row. Final deployment/stock/cart readbacks recorded in the private operating manual. Never reset stock from historical snapshots.
+
 ## Juan Pérez silver dollar preview (2026-12-07)
 - Rick authorized publishing **1999 Canadian Proof Silver Dollar – Voyage of Juan Pérez (225th Anniversary)** as coming soon. New ID `coin-019`; page `products/1999-juan-perez-225th-anniversary-proof-silver-dollar.html`. Price null, quantity 0, purchasable false. No sale activation or pricing was requested.
 - Four supplied PNG photos copied byte-for-byte: outer packaging, open presentation, voyage reverse and Elizabeth II portrait. No image edits or generated coin details. Capsule and illustrated packaging included; clear display stand excluded. Visible packaging handling/edge/corner wear and capsule reflections disclosed. Sterling silver is marked on the packaging; no numerical grade, error/rarity claim, unverified weight, diameter or mintage added.
