@@ -1405,6 +1405,108 @@
       "shippingCountries": [
         "CA"
       ]
+    },
+    {
+      "id": "coin-018",
+      "slug": "2001-year-of-volunteers-10-cent-coin-folder",
+      "title": "2001 Year of Volunteers Presentation Folder & 10-Cent Coin",
+      "url": "products/2001-year-of-volunteers-10-cent-coin-folder.html",
+      "status": "coming-soon",
+      "currency": "CAD",
+      "priceCents": null,
+      "purchasable": false,
+      "quantityAvailable": 0,
+      "coinCount": 1,
+      "year": 2001,
+      "yearLabel": "Presentation folder year",
+      "coinYear": null,
+      "mint": "Royal Canadian Mint",
+      "composition": null,
+      "faceValueCadPerCoin": 0.1,
+      "grade": null,
+      "includes": "One Canadian 10-cent coin in the protective plastic shown, with the Year of Volunteers presentation folder marked 2001. Coin date, composition and finish are under review. Display stand not included.",
+      "images": [
+        {
+          "src": "assets/product-018/01-volunteers-folder-front.png",
+          "thumbnail": "assets/product-018/01-volunteers-folder-front.png",
+          "alt": "Year of Volunteers 2001 presentation folder — front",
+          "sourceWidth": 493,
+          "sourceHeight": 546,
+          "viewBox": [
+            0,
+            0,
+            493,
+            546
+          ],
+          "transform": "",
+          "kind": "packaging"
+        },
+        {
+          "src": "assets/product-018/02-volunteers-folder-angled.png",
+          "thumbnail": "assets/product-018/02-volunteers-folder-angled.png",
+          "alt": "Angled view of the folder and coin in its protective plastic",
+          "sourceWidth": 541,
+          "sourceHeight": 618,
+          "viewBox": [
+            0,
+            0,
+            541,
+            618
+          ],
+          "transform": "",
+          "kind": "packaging"
+        },
+        {
+          "src": "assets/product-018/03-volunteers-folder-open.svg",
+          "thumbnail": "assets/product-018/03-volunteers-folder-open.svg",
+          "alt": "Open presentation folder with the coin and bilingual text",
+          "sourceWidth": 623,
+          "sourceHeight": 696,
+          "viewBox": [
+            0,
+            0,
+            623,
+            696
+          ],
+          "transform": "",
+          "kind": "presentation"
+        },
+        {
+          "src": "assets/product-018/04-volunteers-coin-design.svg",
+          "thumbnail": "assets/product-018/04-volunteers-coin-design.svg",
+          "alt": "Year of Volunteers design photographed through protective plastic",
+          "sourceWidth": 627,
+          "sourceHeight": 735,
+          "viewBox": [
+            0,
+            0,
+            627,
+            735
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-018/05-volunteers-coin-portrait.svg",
+          "thumbnail": "assets/product-018/05-volunteers-coin-portrait.svg",
+          "alt": "Elizabeth II portrait and denomination photographed through protective plastic",
+          "sourceWidth": 627,
+          "sourceHeight": 670,
+          "viewBox": [
+            0,
+            0,
+            627,
+            670
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        }
+      ],
+      "coverImage": 0,
+      "shippingIncluded": true,
+      "shippingCountries": [
+        "CA"
+      ]
     }
   ]
 }
