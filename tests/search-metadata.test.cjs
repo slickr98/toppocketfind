@@ -91,3 +91,15 @@ test('the Canoe offer describes one complete three-coin lot at the lot price', a
   assert.equal(item.additionalProperty.find(p => p.name === 'Coins per purchase quantity').value, 3);
   assert.ok(item.image[0].contentUrl.endsWith('01-three-coins-photo.jpg'));
 });
+
+
+test('Gretzky metadata preserves manufacturer, serial, alloy and medallion classification', () => {
+  const p = products.find(p => p.id === 'coin-021');
+  const item = metadataFor(p)['@graph'].find(p => p['@type'] === 'Product');
+  assert.equal(item.category, 'Collectible medallions');
+  assert.equal(item.brand.name, 'The Highland Mint');
+  assert.equal(item.serialNumber, '08468');
+  assert.equal(item.offers.price, '34.95');
+  assert.equal(item.additionalProperty.find(p => p.name === 'Composition').value, 'Solid nickel silver');
+  assert.equal(item.additionalProperty.find(p => p.name === 'Medallions per purchase quantity').value, 1);
+});

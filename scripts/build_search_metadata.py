@@ -57,14 +57,16 @@ def product_graph(p):
         "@type": "Product", "@id": url + "#product", "url": url,
         "mainEntityOfPage": url, "name": p["title"], "sku": p["id"],
         "description": p["includes"] + (" Shipping included within Canada." if p.get("shippingIncluded") else "") + (" No third-party grade assigned." if p.get("grade") is None else ""),
-        "image": photo_objects(p), "category": "Collectible coins",
+        "image": photo_objects(p), "category": p.get("schemaCategory", "Collectible coins"),
         "brand": {"@type": "Brand", "name": p["mint"]},
         "additionalProperty": [
             {"@type": "PropertyValue", "name": "Year", "value": p["year"]},
             *([{"@type": "PropertyValue", "name": "Composition", "value": p["composition"]}] if p.get("composition") else []),
-            {"@type": "PropertyValue", "name": "Coins per purchase quantity", "value": p["coinCount"]},
+            {"@type": "PropertyValue", "name": p.get("purchaseUnitLabel", "Coins") + " per purchase quantity", "value": p["coinCount"]},
         ],
     }
+    if p.get("serialNumber"):
+        product["serialNumber"] = p["serialNumber"]
     if p.get("purchasable") and p.get("priceCents") is not None:
         product["offers"] = {
             "@type": "Offer", "@id": url + "#offer", "url": url,

@@ -1677,6 +1677,79 @@
         "CA"
       ],
       "itemType": "Commemorative medal"
+    },
+    {
+      "id": "coin-021",
+      "slug": "1999-wayne-gretzky-retirement-medallion-08468",
+      "title": "1999 Wayne Gretzky Retirement Medallion – No. 08468",
+      "url": "products/1999-wayne-gretzky-retirement-medallion-08468.html",
+      "status": "available",
+      "currency": "CAD",
+      "priceCents": 3495,
+      "purchasable": true,
+      "quantityAvailable": 1,
+      "coinCount": 1,
+      "year": 1999,
+      "mint": "The Highland Mint",
+      "composition": "Solid nickel silver",
+      "grade": null,
+      "includes": "One 1999 Wayne Gretzky retirement medallion numbered 08468 in its protective capsule, with the presentation case and matching certificate of authenticity shown. Great overall condition, with slight wear to the presentation case.",
+      "images": [
+        {
+          "src": "assets/product-021/01-gretzky-portrait-08468.png",
+          "thumbnail": "assets/product-021/01-gretzky-portrait-08468.png",
+          "alt": "Wayne Gretzky retirement portrait and April 18, 1999 inscription",
+          "sourceWidth": 615,
+          "sourceHeight": 600,
+          "viewBox": [
+            0,
+            0,
+            615,
+            600
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-021/02-gretzky-reverse-08468.png",
+          "thumbnail": "assets/product-021/02-gretzky-reverse-08468.png",
+          "alt": "Career achievements, team emblems and limited-edition number 08468",
+          "sourceWidth": 621,
+          "sourceHeight": 585,
+          "viewBox": [
+            0,
+            0,
+            621,
+            585
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-021/03-gretzky-case-certificate-08468.png",
+          "thumbnail": "assets/product-021/03-gretzky-case-certificate-08468.png",
+          "alt": "Presentation case and matching Highland Mint certificate numbered 08468",
+          "sourceWidth": 625,
+          "sourceHeight": 631,
+          "viewBox": [
+            0,
+            0,
+            625,
+            631
+          ],
+          "transform": "",
+          "kind": "presentation"
+        }
+      ],
+      "coverImage": 0,
+      "shippingIncluded": true,
+      "shippingCountries": [
+        "CA"
+      ],
+      "itemType": "Commemorative medallion",
+      "schemaCategory": "Collectible medallions",
+      "purchaseUnitLabel": "Medallions",
+      "serialNumber": "08468"
     }
   ]
 }

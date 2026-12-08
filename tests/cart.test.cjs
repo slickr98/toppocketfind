@@ -146,3 +146,16 @@ test('Royal Visit medals sell individually at CAD69.95 with a two-medal cap', as
   assert.equal(shop.get()[0].qty * shop.get()[0].priceCents, 13990);
   assert.throws(() => shop.add(product.id, 1));
 });
+
+
+test('Gretzky 08468 is one separately numbered medallion at CAD34.95', async () => {
+  const product = JSON.parse(fs.readFileSync('api/coins.json')).products.find(row => row.id === 'coin-021');
+  const {shop} = await setup('[]', [product]);
+  assert.equal(product.serialNumber, '08468');
+  assert.equal(product.composition, 'Solid nickel silver');
+  assert.throws(() => shop.add(product.id, 2));
+  shop.add(product.id, 1);
+  assert.equal(shop.get()[0].qty, 1);
+  assert.equal(shop.get()[0].priceCents, 3495);
+  assert.throws(() => shop.add(product.id, 1));
+});
