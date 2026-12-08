@@ -1750,6 +1750,79 @@
       "schemaCategory": "Collectible medallions",
       "purchaseUnitLabel": "Medallions",
       "serialNumber": "08468"
+    },
+    {
+      "id": "coin-022",
+      "slug": "1999-wayne-gretzky-retirement-medallion-28819",
+      "title": "1999 Wayne Gretzky Retirement Medallion – No. 28819",
+      "url": "products/1999-wayne-gretzky-retirement-medallion-28819.html",
+      "status": "available",
+      "currency": "CAD",
+      "priceCents": 3495,
+      "purchasable": true,
+      "quantityAvailable": 1,
+      "coinCount": 1,
+      "year": 1999,
+      "mint": "The Highland Mint",
+      "composition": "Solid nickel silver",
+      "grade": null,
+      "includes": "One 1999 Wayne Gretzky retirement medallion numbered 28819 in its protective capsule, with the presentation case and matching certificate of authenticity shown. Presentation case shows light wear.",
+      "images": [
+        {
+          "src": "assets/product-022/01-gretzky-portrait-28819.png",
+          "thumbnail": "assets/product-022/01-gretzky-portrait-28819.png",
+          "alt": "Wayne Gretzky retirement portrait and April 18, 1999 inscription",
+          "sourceWidth": 615,
+          "sourceHeight": 648,
+          "viewBox": [
+            0,
+            0,
+            615,
+            648
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-022/02-gretzky-reverse-28819.png",
+          "thumbnail": "assets/product-022/02-gretzky-reverse-28819.png",
+          "alt": "Career achievements, team emblems and limited-edition number 28819",
+          "sourceWidth": 608,
+          "sourceHeight": 641,
+          "viewBox": [
+            0,
+            0,
+            608,
+            641
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-022/03-gretzky-case-certificate-28819.png",
+          "thumbnail": "assets/product-022/03-gretzky-case-certificate-28819.png",
+          "alt": "Presentation case and matching Highland Mint certificate numbered 28819",
+          "sourceWidth": 570,
+          "sourceHeight": 594,
+          "viewBox": [
+            0,
+            0,
+            570,
+            594
+          ],
+          "transform": "",
+          "kind": "presentation"
+        }
+      ],
+      "coverImage": 0,
+      "shippingIncluded": true,
+      "shippingCountries": [
+        "CA"
+      ],
+      "itemType": "Commemorative medallion",
+      "schemaCategory": "Collectible medallions",
+      "purchaseUnitLabel": "Medallions",
+      "serialNumber": "28819"
     }
   ]
 }

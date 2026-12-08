@@ -103,3 +103,14 @@ test('Gretzky metadata preserves manufacturer, serial, alloy and medallion class
   assert.equal(item.additionalProperty.find(p => p.name === 'Composition').value, 'Solid nickel silver');
   assert.equal(item.additionalProperty.find(p => p.name === 'Medallions per purchase quantity').value, 1);
 });
+
+test('Second Gretzky metadata preserves manufacturer, serial, alloy and medallion classification', () => {
+  const p = products.find(p => p.id === 'coin-022');
+  const item = metadataFor(p)['@graph'].find(p => p['@type'] === 'Product');
+  assert.equal(item.category, 'Collectible medallions');
+  assert.equal(item.brand.name, 'The Highland Mint');
+  assert.equal(item.serialNumber, '28819');
+  assert.equal(item.offers.price, '34.95');
+  assert.equal(item.additionalProperty.find(p => p.name === 'Composition').value, 'Solid nickel silver');
+  assert.equal(item.additionalProperty.find(p => p.name === 'Medallions per purchase quantity').value, 1);
+});
