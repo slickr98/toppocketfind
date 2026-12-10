@@ -1,5 +1,11 @@
 # Top Pocket Find — project handoff
-Updated 2026-12-09 (Atlantic). Read this before continuing work. This handoff preserves decisions from the product-listing chat; confirm current source and stock before future edits.
+Updated 2026-12-10 (Atlantic). Read this before continuing work. This handoff preserves decisions from the product-listing chat; confirm current source and stock before future edits.
+
+
+## Maple Leaf Gardens final regular-season game medallion listed (2026-12-10)
+- Rick authorized CAD39.95, quantity ONE and active publication. New coin-024; serial 6461 confirmed by Rick. Enviromint fine-bronze Toronto Maple Leafs commemorative for the February 13, 1999 final regular-season game at Maple Leaf Gardens. Edition limit no more than 10,000, not an asserted production total. Original box, capsule and certificate included; clear display stand excluded. Generic multi-variant certificate does not establish gold/silver content. No numerical grade, weight or diameter claim.
+- Four original PNGs copied byte-for-byte. Supplied image #2 complete presentation is cover, then #4 Leafs logo, #3 Gardens/serial, #1 closed box. Reference chat screenshot excluded; its older price superseded. Light packaging handling wear and capsule-reflection notes retained.
+- Prior twenty-three products preserved. Twenty-four active listings; twenty-five sitemap URLs including home. New ID seeds one on inventory initialization; do not reset existing stock. Backend catalog refresh required outside server root; confirm no auto-deploy first. Final deploy, live stock/cart checks and private document updates recorded in operating manual. No real checkout/payment test; hosting migration unchanged.
 
 ## Washington, D.C. Panorama medallion listed (2026-12-09)
 - Rick authorized **CAD14.95**, quantity **ONE**, active publication with supplied image #1 as cover. New ID `coin-023`; `products/washington-dc-panorama-commemorative-medallion.html`; title **Washington, D.C. Panorama Commemorative Medallion**. Protective capsule only; presentation box absent. User’s current CAD14.95 overrides the older CAD12.95 recommendation visible in a reference screenshot.

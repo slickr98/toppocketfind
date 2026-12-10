@@ -1895,6 +1895,94 @@
       "itemType": "Souvenir medallion",
       "schemaCategory": "Collectible medallions",
       "purchaseUnitLabel": "Medallions"
+    },
+    {
+      "id": "coin-024",
+      "slug": "1999-toronto-maple-leafs-maple-leaf-gardens-final-game-medallion-6461",
+      "title": "1999 Toronto Maple Leafs – Maple Leaf Gardens Final Game Commemorative Medallion – No. 6461",
+      "url": "products/1999-toronto-maple-leafs-maple-leaf-gardens-final-game-medallion-6461.html",
+      "status": "available",
+      "currency": "CAD",
+      "priceCents": 3995,
+      "purchasable": true,
+      "quantityAvailable": 1,
+      "coinCount": 1,
+      "year": 1999,
+      "mint": "Enviromint",
+      "composition": "Fine bronze",
+      "grade": null,
+      "includes": "One fine-bronze Maple Leaf Gardens final regular-season game commemorative medallion, numbered 6461, with protective capsule, original presentation box and certificate of authenticity. Display stand not included.",
+      "images": [
+        {
+          "src": "assets/product-024/01-maple-leafs-presentation.png",
+          "thumbnail": "assets/product-024/01-maple-leafs-presentation.png",
+          "alt": "Complete presentation with box, certificate and encapsulated medallion; display stand not included",
+          "sourceWidth": 1035,
+          "sourceHeight": 714,
+          "viewBox": [
+            0,
+            0,
+            1035,
+            714
+          ],
+          "transform": "",
+          "kind": "presentation"
+        },
+        {
+          "src": "assets/product-024/02-maple-leafs-final-game.png",
+          "thumbnail": "assets/product-024/02-maple-leafs-final-game.png",
+          "alt": "Toronto Maple Leafs logo and final regular-season game date, February 13, 1999",
+          "sourceWidth": 607,
+          "sourceHeight": 621,
+          "viewBox": [
+            0,
+            0,
+            607,
+            621
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-024/03-maple-leaf-gardens-6461.png",
+          "thumbnail": "assets/product-024/03-maple-leaf-gardens-6461.png",
+          "alt": "Maple Leaf Gardens Memories and Dreams design with serial number 6461",
+          "sourceWidth": 612,
+          "sourceHeight": 669,
+          "viewBox": [
+            0,
+            0,
+            612,
+            669
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-024/04-maple-leafs-box.png",
+          "thumbnail": "assets/product-024/04-maple-leafs-box.png",
+          "alt": "Original Toronto Maple Leafs limited-edition presentation box",
+          "sourceWidth": 607,
+          "sourceHeight": 618,
+          "viewBox": [
+            0,
+            0,
+            607,
+            618
+          ],
+          "transform": "",
+          "kind": "packaging"
+        }
+      ],
+      "coverImage": 0,
+      "shippingIncluded": true,
+      "shippingCountries": [
+        "CA"
+      ],
+      "itemType": "Commemorative medallion",
+      "schemaCategory": "Collectible medallions",
+      "purchaseUnitLabel": "Medallions",
+      "serialNumber": "6461"
     }
   ]
 }
