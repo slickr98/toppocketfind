@@ -1823,6 +1823,78 @@
       "schemaCategory": "Collectible medallions",
       "purchaseUnitLabel": "Medallions",
       "serialNumber": "28819"
+    },
+    {
+      "id": "coin-023",
+      "slug": "washington-dc-panorama-commemorative-medallion",
+      "title": "Washington, D.C. Panorama Commemorative Medallion",
+      "url": "products/washington-dc-panorama-commemorative-medallion.html",
+      "status": "available",
+      "currency": "CAD",
+      "priceCents": 1495,
+      "purchasable": true,
+      "quantityAvailable": 1,
+      "coinCount": 1,
+      "year": null,
+      "mint": null,
+      "composition": "Gold-tone metal; composition unverified",
+      "grade": null,
+      "includes": "One Washington, D.C. Panorama commemorative medallion in the protective capsule shown. Protective capsule only; no presentation box included. Metal composition unverified.",
+      "images": [
+        {
+          "src": "assets/product-023/01-washington-dc-landmarks.png",
+          "thumbnail": "assets/product-023/01-washington-dc-landmarks.png",
+          "alt": "Washington, D.C. landmarks design photographed through the protective capsule",
+          "sourceWidth": 556,
+          "sourceHeight": 562,
+          "viewBox": [
+            0,
+            0,
+            556,
+            562
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-023/02-washington-dc-eagle.png",
+          "thumbnail": "assets/product-023/02-washington-dc-eagle.png",
+          "alt": "Eagle-and-shield reverse design photographed through the protective capsule",
+          "sourceWidth": 572,
+          "sourceHeight": 569,
+          "viewBox": [
+            0,
+            0,
+            572,
+            569
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-023/03-washington-dc-capsule-angle.png",
+          "thumbnail": "assets/product-023/03-washington-dc-capsule-angle.png",
+          "alt": "Angled view of the Washington, D.C. medallion in its protective capsule",
+          "sourceWidth": 613,
+          "sourceHeight": 507,
+          "viewBox": [
+            0,
+            0,
+            613,
+            507
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        }
+      ],
+      "coverImage": 0,
+      "shippingIncluded": true,
+      "shippingCountries": [
+        "CA"
+      ],
+      "itemType": "Souvenir medallion",
+      "schemaCategory": "Collectible medallions",
+      "purchaseUnitLabel": "Medallions"
     }
   ]
 }

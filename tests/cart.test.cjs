@@ -177,3 +177,16 @@ test('Gretzky 28819 has its own one-unit stock independent of 08468', async () =
   assert.equal(shop.get()[0].id, first.id);
   assert.equal(shop.get()[0].qty, 1);
 });
+
+
+test('Washington medallion sells at CAD14.95 with one available and capsule only', async () => {
+  const product = JSON.parse(fs.readFileSync('api/coins.json')).products.find(p => p.id === 'coin-023');
+  const {shop} = await setup('[]', [product]);
+  assert.equal(product.priceCents, 1495);
+  assert.match(product.includes, /no presentation box included/i);
+  assert.equal(product.mint, null); assert.equal(product.year, null);
+  assert.throws(() => shop.add(product.id, 2));
+  shop.add(product.id, 1);
+  assert.equal(shop.get()[0].priceCents, 1495);
+  assert.throws(() => shop.add(product.id, 1));
+});

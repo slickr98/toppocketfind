@@ -58,9 +58,9 @@ def product_graph(p):
         "mainEntityOfPage": url, "name": p["title"], "sku": p["id"],
         "description": p["includes"] + (" Shipping included within Canada." if p.get("shippingIncluded") else "") + (" No third-party grade assigned." if p.get("grade") is None else ""),
         "image": photo_objects(p), "category": p.get("schemaCategory", "Collectible coins"),
-        "brand": {"@type": "Brand", "name": p["mint"]},
+        **({"brand": {"@type": "Brand", "name": p["mint"]}} if p.get("mint") else {}),
         "additionalProperty": [
-            {"@type": "PropertyValue", "name": "Year", "value": p["year"]},
+            *([{"@type": "PropertyValue", "name": "Year", "value": p["year"]}] if p.get("year") else []),
             *([{"@type": "PropertyValue", "name": "Composition", "value": p["composition"]}] if p.get("composition") else []),
             {"@type": "PropertyValue", "name": p.get("purchaseUnitLabel", "Coins") + " per purchase quantity", "value": p["coinCount"]},
         ],

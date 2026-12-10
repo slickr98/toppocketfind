@@ -114,3 +114,16 @@ test('Second Gretzky metadata preserves manufacturer, serial, alloy and medallio
   assert.equal(item.additionalProperty.find(p => p.name === 'Composition').value, 'Solid nickel silver');
   assert.equal(item.additionalProperty.find(p => p.name === 'Medallions per purchase quantity').value, 1);
 });
+
+
+test('Washington offer omits unknown maker and year and preserves capsule-only inclusion', () => {
+  const p = products.find(p => p.id === 'coin-023');
+  const item = metadataFor(p)['@graph'].find(p => p['@type'] === 'Product');
+  assert.equal(item.brand, undefined);
+  assert.equal(item.serialNumber, undefined);
+  assert.equal(item.additionalProperty.some(p => p.name === 'Year'), false);
+  assert.equal(item.offers.price, '14.95');
+  assert.equal(item.category, 'Collectible medallions');
+  assert.match(item.description, /no presentation box included/i);
+  assert.match(item.additionalProperty.find(p => p.name === 'Composition').value, /unverified/);
+});
