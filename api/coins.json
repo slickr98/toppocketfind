@@ -1696,6 +1696,21 @@
       "includes": "One 1999 Wayne Gretzky retirement medallion numbered 08468 in its protective capsule, with the presentation case and matching certificate of authenticity shown. Great overall condition, with slight wear to the presentation case.",
       "images": [
         {
+          "src": "assets/product-021/03-gretzky-case-certificate-08468.png",
+          "thumbnail": "assets/product-021/03-gretzky-case-certificate-08468.png",
+          "alt": "Presentation case and matching Highland Mint certificate numbered 08468",
+          "sourceWidth": 625,
+          "sourceHeight": 631,
+          "viewBox": [
+            0,
+            0,
+            625,
+            631
+          ],
+          "transform": "",
+          "kind": "presentation"
+        },
+        {
           "src": "assets/product-021/01-gretzky-portrait-08468.png",
           "thumbnail": "assets/product-021/01-gretzky-portrait-08468.png",
           "alt": "Wayne Gretzky retirement portrait and April 18, 1999 inscription",
@@ -1724,21 +1739,6 @@
           ],
           "transform": "",
           "kind": "coin-detail"
-        },
-        {
-          "src": "assets/product-021/03-gretzky-case-certificate-08468.png",
-          "thumbnail": "assets/product-021/03-gretzky-case-certificate-08468.png",
-          "alt": "Presentation case and matching Highland Mint certificate numbered 08468",
-          "sourceWidth": 625,
-          "sourceHeight": 631,
-          "viewBox": [
-            0,
-            0,
-            625,
-            631
-          ],
-          "transform": "",
-          "kind": "presentation"
         }
       ],
       "coverImage": 0,
@@ -1769,6 +1769,21 @@
       "includes": "One 1999 Wayne Gretzky retirement medallion numbered 28819 in its protective capsule, with the presentation case and matching certificate of authenticity shown. Presentation case shows light wear.",
       "images": [
         {
+          "src": "assets/product-022/03-gretzky-case-certificate-28819.png",
+          "thumbnail": "assets/product-022/03-gretzky-case-certificate-28819.png",
+          "alt": "Presentation case and matching Highland Mint certificate numbered 28819",
+          "sourceWidth": 570,
+          "sourceHeight": 594,
+          "viewBox": [
+            0,
+            0,
+            570,
+            594
+          ],
+          "transform": "",
+          "kind": "presentation"
+        },
+        {
           "src": "assets/product-022/01-gretzky-portrait-28819.png",
           "thumbnail": "assets/product-022/01-gretzky-portrait-28819.png",
           "alt": "Wayne Gretzky retirement portrait and April 18, 1999 inscription",
@@ -1797,21 +1812,6 @@
           ],
           "transform": "",
           "kind": "coin-detail"
-        },
-        {
-          "src": "assets/product-022/03-gretzky-case-certificate-28819.png",
-          "thumbnail": "assets/product-022/03-gretzky-case-certificate-28819.png",
-          "alt": "Presentation case and matching Highland Mint certificate numbered 28819",
-          "sourceWidth": 570,
-          "sourceHeight": 594,
-          "viewBox": [
-            0,
-            0,
-            570,
-            594
-          ],
-          "transform": "",
-          "kind": "presentation"
         }
       ],
       "coverImage": 0,

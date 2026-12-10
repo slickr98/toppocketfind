@@ -2,6 +2,10 @@
 Updated 2026-12-10 (Atlantic). Read this before continuing work. This handoff preserves decisions from the product-listing chat; confirm current source and stock before future edits.
 
 
+## Gretzky covers changed to presentation photos (2026-12-10)
+- Rick requested both Gretzky listings use their case-and-matching-certificate photograph as cover, following his screenshot. coin-021 No.08468 uses its own original 03-gretzky-case-certificate-08468.png; coin-022 No.28819 uses its own corresponding 28819 photo. Gallery order now presentation, portrait, reverse for each. Collection cards, initial main/lightbox images, captions, thumbnail order and catalog cover agree. Screenshot itself is reference only.
+- Original image bytes retained, no image editing or new assets. Price CAD34.95 each, quantity seed one each, serials, inclusions and all other product fields unchanged. Other listings untouched. Metadata/sitemap rebuilt and checked; detail-photo SEO preference retained. Gallery-only catalog changes do not alter checkout-consumed fields: no backend deployment or stock writes required. Live readback and documentation verification recorded in private manual.
+
 ## Maple Leaf Gardens final regular-season game medallion listed (2026-12-10)
 - Rick authorized CAD39.95, quantity ONE and active publication. New coin-024; serial 6461 confirmed by Rick. Enviromint fine-bronze Toronto Maple Leafs commemorative for the February 13, 1999 final regular-season game at Maple Leaf Gardens. Edition limit no more than 10,000, not an asserted production total. Original box, capsule and certificate included; clear display stand excluded. Generic multi-variant certificate does not establish gold/silver content. No numerical grade, weight or diameter claim.
 - Four original PNGs copied byte-for-byte. Supplied image #2 complete presentation is cover, then #4 Leafs logo, #3 Gardens/serial, #1 closed box. Reference chat screenshot excluded; its older price superseded. Light packaging handling wear and capsule-reflection notes retained.
