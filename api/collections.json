@@ -1,0 +1,41 @@
+{
+  "packagingTypes": [
+    {
+      "id": "case-and-sleeve",
+      "label": "Original case and sleeve"
+    },
+    {
+      "id": "case-only",
+      "label": "Case only"
+    },
+    {
+      "id": "raw",
+      "label": "Raw silver dollars"
+    }
+  ],
+  "collections": [
+    {
+      "id": "silver-dollars-case-and-sleeve",
+      "title": "Canadian Silver Dollars — You Choose",
+      "url": "collections/canadian-silver-dollars-case-and-sleeve.html",
+      "packagingType": "case-and-sleeve",
+      "subtitle": "Original plastic case and RCM sleeve included.",
+      "coverArtwork": {
+        "src": "assets/collections/silver-dollars-case-and-sleeve.png",
+        "alt": "Illustrative Canadian silver dollar in a plastic case with an RCM sleeve and You Choose lettering; collection artwork, not an individual product photograph."
+      },
+      "productIds": [
+        "coin-007",
+        "coin-008",
+        "coin-009",
+        "coin-010",
+        "coin-011",
+        "coin-012",
+        "coin-013",
+        "coin-014",
+        "coin-015",
+        "coin-016"
+      ]
+    }
+  ]
+}

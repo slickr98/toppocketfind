@@ -105,7 +105,27 @@ def rendered_block(data):
     return '  <script id="search-metadata" type="application/ld+json">\n' + content + '\n  </script>\n'
 
 
-def sitemap(products):
+def collection_graph(collection, products):
+    url = BASE + collection['url']
+    by_id = {product['id']: product for product in products}
+    members = [by_id[product_id] for product_id in collection['productIds']]
+    return {'@context': SCHEMA, '@graph': [
+        {'@type': 'CollectionPage', '@id': url + '#collection', 'url': url,
+         'name': collection['title'], 'description': collection['subtitle'],
+         'mainEntity': {'@id': url + '#items'},
+         'image': {'@type': 'ImageObject', 'contentUrl': BASE + collection['coverArtwork']['src'],
+                   'caption': 'Illustrative collection artwork; individual listings show the actual coins.'}},
+        {'@type': 'ItemList', '@id': url + '#items', 'numberOfItems': len(members),
+         'itemListElement': [{'@type': 'ListItem', 'position': index + 1,
+                             'name': product['title'], 'url': BASE + product['url']}
+                            for index, product in enumerate(members)]},
+        {'@type': 'BreadcrumbList', '@id': url + '#breadcrumbs', 'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'The collection', 'item': BASE},
+            {'@type': 'ListItem', 'position': 2, 'name': collection['title'], 'item': url}]}
+    ]}
+
+
+def sitemap(products, collections):
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">',
              '  <url><loc>' + BASE + '</loc></url>']
@@ -114,6 +134,8 @@ def sitemap(products):
         for src in dict.fromkeys(image["src"] for image in p["images"]):
             lines.append('    <image:image><image:loc>' + escape(BASE + src) + '</image:loc></image:image>')
         lines.append('  </url>')
+    for collection in collections:
+        lines.append('  <url><loc>' + escape(BASE + collection['url']) + '</loc></url>')
     return '\n'.join(lines) + '\n</urlset>\n'
 
 
@@ -122,8 +144,10 @@ def main():
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     products = json.loads((ROOT / "api/coins.json").read_text())["products"]
+    collections = json.loads((ROOT / "api/collections.json").read_text())["collections"]
     data = {"index.html": {"@context": SCHEMA, **store()}}
     data.update({p["url"]: product_graph(p) for p in products})
+    data.update({collection['url']: collection_graph(collection, products) for collection in collections})
     stale = []
     for filename, graph in data.items():
         path = ROOT / filename
@@ -134,7 +158,7 @@ def main():
             stale.append(filename)
             if not args.check:
                 path.write_text(new)
-    xml = sitemap(products)
+    xml = sitemap(products, collections)
     if (ROOT / "sitemap.xml").read_text() != xml:
         stale.append("sitemap.xml")
         if not args.check:

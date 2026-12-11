@@ -8,7 +8,7 @@ async function setup(initial = '[]', products = [coin]) {
   const window = new EventTarget();
   const document = new EventTarget(); document.hidden = true;
   const context = {window, document, localStorage: {getItem: k => values.get(k) || null, setItem: (k,v) => values.set(k,v)},
-    Event, AbortSignal, setInterval: () => {}, fetch: async url => ({ok: true, json: async () => url === '/api/coins.json' ? {products} : {products:[{id:'coin-001',quantityAvailable:3}],checkoutReady:false}})};
+    Event, AbortSignal, setInterval: () => {}, fetch: async url => ({ok: true, json: async () => url === '/api/coins.json' ? {products} : {products:products.map(p=>({id:p.id,quantityAvailable:p.quantityAvailable})),checkoutReady:false}})};
   vm.runInNewContext(fs.readFileSync('js/shop.js','utf8'), context);
   await window.tpfShop.ready;
   await window.tpfShop.refreshStock();
@@ -34,16 +34,16 @@ test('bad local data and manipulated prices are normalized', async () => {
 });
 test('live stock refresh clamps existing bag and handles sold out', async () => {
   const {shop,context} = await setup(); shop.add('coin-001', 3);
-  context.fetch = async () => ({ok:true,json:async()=>({products:[{id:'coin-001',quantityAvailable:1}],checkoutReady:true,paymentMode:'live'})});
+  context.fetch = async url => ({ok:true,json:async()=>url === '/api/coins.json' ? {products:[coin]} : ({products:[{id:'coin-001',quantityAvailable:1}],checkoutReady:true,paymentMode:'live'})});
   await shop.refreshStock(); assert.equal(shop.get()[0].qty,1); assert.equal(shop.checkoutReady(),true);
-  context.fetch = async () => ({ok:true,json:async()=>({products:[{id:'coin-001',quantityAvailable:0}],checkoutReady:true,paymentMode:'live'})});
+  context.fetch = async url => ({ok:true,json:async()=>url === '/api/coins.json' ? {products:[coin]} : ({products:[{id:'coin-001',quantityAvailable:0}],checkoutReady:true,paymentMode:'live'})});
   await shop.refreshStock(); assert.equal(shop.get().length,0); assert.throws(()=>shop.add('coin-001',1));
 });
 test('slow stock requests are shared, disable checkout while pending, and recover', async () => {
   const {shop,context} = await setup();
   await shop.refreshStock();
   let finish, requests = 0;
-  context.fetch = () => { requests++; return new Promise(resolve => { finish = resolve; }); };
+  context.fetch = url => { if (url === '/api/coins.json') return Promise.resolve({ok:true,json:async()=>({products:[coin]})}); requests++; return new Promise(resolve => { finish = resolve; }); };
   const first = shop.refreshStock();
   const second = shop.refreshStock();
   assert.equal(requests, 1);
@@ -73,7 +73,7 @@ test('coming-soon coins stay out of carts even when stock service reports stock'
   const {shop, context} = await setup(initial, [coin, ...upcoming]);
   assert.equal(shop.get().length, 0);
   for (const row of upcoming) assert.throws(() => shop.add(row.id, 1), /coming soon/);
-  context.fetch = async () => ({ok: true, json: async () => ({products: upcoming.map(row => ({id: row.id, quantityAvailable: 3})), checkoutReady: true, paymentMode: 'live'})});
+  context.fetch = async url => ({ok: true, json: async () => url === '/api/coins.json' ? {products:[coin,...upcoming]} : ({products: [coin,...upcoming].map(row => ({id: row.id, quantityAvailable: 3})), checkoutReady: true, paymentMode: 'live'})});
   await shop.refreshStock();
   for (const row of upcoming) {
     assert.equal(shop.product(row.id).quantityAvailable, 0);
@@ -189,4 +189,18 @@ test('Washington medallion sells at CAD14.95 with one available and capsule only
   shop.add(product.id, 1);
   assert.equal(shop.get()[0].priceCents, 1495);
   assert.throws(() => shop.add(product.id, 1));
+});
+
+
+test('refresh updates prices with verified inventory and never restores stock from catalog seeds', async () => {
+  const {shop,context} = await setup(); shop.add(coin.id,1);
+  const changed={...coin,priceCents:4500,quantityAvailable:999};
+  context.fetch = async url => ({ok:true,json:async()=>url === '/api/coins.json' ? {products:[changed]} : {products:[{id:coin.id,quantityAvailable:1}],checkoutReady:true,paymentMode:'live'}});
+  await shop.refreshStock();
+  assert.equal(shop.get()[0].priceCents,4500);
+  assert.equal(shop.product(coin.id).quantityAvailable,1);
+  context.fetch = async url => ({ok:true,json:async()=>url === '/api/coins.json' ? {products:[changed]} : {products:[],checkoutReady:true,paymentMode:'live'}});
+  await shop.refreshStock();
+  assert.equal(shop.product(coin.id).quantityAvailable,0);
+  assert.equal(shop.get().length,0);
 });

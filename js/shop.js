@@ -55,25 +55,39 @@
     if (item) item.qty = Math.min(item.maxQty, Math.max(0, integer(qty)));
     return save(items.filter(row => row.qty > 0));
   }
-  function refreshStock() {
+  function refreshStock(reloadCatalog = true) {
     if (inventoryRequest) return inventoryRequest;
     checkingStock = true;
     window.dispatchEvent(new Event('tpf:stock'));
-    inventoryRequest = loadStock().finally(() => { inventoryRequest = null; });
+    inventoryRequest = loadStock(reloadCatalog).finally(() => { inventoryRequest = null; });
     return inventoryRequest;
   }
-  async function loadStock() {
+  async function loadStock(reloadCatalog) {
     try {
-      const response = await fetch(`${API}/inventory`, {cache: 'no-store', signal: AbortSignal.timeout(90000)});
-      if (!response.ok) throw new Error('Stock service unavailable');
-      const data = await response.json();
-      if (!Array.isArray(data.products)) throw new Error('Invalid stock response');
+      const [data, currentProducts] = await Promise.all([
+        fetch(`${API}/inventory`, {cache: 'no-store', signal: AbortSignal.timeout(90000)}).then(response => {
+          if (!response.ok) throw new Error('Stock service unavailable');
+          return response.json();
+        }),
+        reloadCatalog ? fetch('/api/coins.json', {cache: 'no-store', signal: AbortSignal.timeout(90000)}).then(response => {
+          if (!response.ok) throw new Error('Catalog unavailable');
+          return response.json();
+        }).then(data => data.products) : Promise.resolve([...catalog.values()])
+      ]);
+      if (!Array.isArray(data.products) || !Array.isArray(currentProducts) || currentProducts.some(product =>
+        !product || typeof product.id !== 'string' || typeof product.title !== 'string' ||
+        (product.purchasable !== false && product.status !== 'coming-soon' && !Number.isSafeInteger(product.priceCents)))) {
+        throw new Error('Invalid stock or catalog response');
+      }
+      // Commit prices and verified stock together; catalog seeds cannot restock an item.
+      const updated = new Map(currentProducts.map(product => [product.id, {...product, quantityAvailable: 0}]));
       for (const product of data.products || []) {
-        const known = catalog.get(product.id);
+        const known = updated.get(product.id);
         if (known && Number.isSafeInteger(product.quantityAvailable) && product.quantityAvailable >= 0) {
-          catalog.set(product.id, {...known, quantityAvailable: known.purchasable === false || known.status === 'coming-soon' ? 0 : product.quantityAvailable});
+          updated.set(product.id, {...known, quantityAvailable: known.purchasable === false || known.status === 'coming-soon' ? 0 : product.quantityAvailable});
         }
       }
+      catalog = updated;
       paymentMode = ['test', 'live'].includes(data.paymentMode) ? data.paymentMode : null;
       checkoutReady = data.checkoutReady === true && paymentMode !== null;
       stockFailed = false;
@@ -89,7 +103,7 @@
   }).then(data => {
     catalog = new Map(data.products.map(product => [product.id, product]));
     try { save(read()); } catch { /* Report storage errors when adding to the bag. */ }
-    refreshStock();
+    refreshStock(false);
   });
   window.tpfShop = {get, save, add, setQuantity, money, ready, refreshStock,
     product: id => catalog.get(id), checkoutReady: () => checkoutReady && !checkingStock,

@@ -7,6 +7,8 @@
   const menuToggle = $('.menu-toggle');
   const menu = $('#mobile-nav');
   const cards = [...document.querySelectorAll('.product-card')];
+  const collectionId = document.body.dataset.collectionId;
+  let collectionState = {state: 'checking', products: []};
   const dialog = $('#detail-dialog');
   let dialogTrigger = null;
   function setSearch(open, focus = true) {
@@ -36,11 +38,20 @@
     let matches = 0;
     cards.forEach(card => {
       const haystack = `${card.dataset.keywords} ${card.dataset.title} ${card.dataset.theme}`.toLocaleLowerCase();
-      card.hidden = !terms.every(term => haystack.includes(term));
+      const matchesQuery = terms.every(term => haystack.includes(term));
+      if (card.dataset.collectionId) {
+        // Searching reveals the original individual listings, with their own URLs.
+        card.hidden = terms.length > 0;
+      } else if (collectionId) {
+        card.hidden = collectionState.state !== 'available' ||
+          !collectionState.products.some(product => product.id === card.dataset.productId) || !matchesQuery;
+      } else {
+        card.hidden = (!terms.length && Boolean(card.dataset.collectionMember)) || !matchesQuery;
+      }
       if (!card.hidden) matches++;
     });
     $('#collection-count').textContent = String(matches).padStart(2, '0');
-    $('#empty-results').hidden = matches !== 0;
+    $('#empty-results').hidden = matches !== 0 || Boolean(collectionId && (collectionState.state !== 'available' || !terms.length));
     $('#search-status').textContent = terms.length ? `${matches} result${matches === 1 ? '' : 's'} found.` : '';
   }
   const initialQuery = new URLSearchParams(window.location.search).get('q');
@@ -74,13 +85,68 @@
         card.querySelector('a.product-image')?.setAttribute('aria-label', `View ${card.dataset.title}, ${comingSoon ? 'coming soon' : badge.hidden ? (product.coinCount > 1 ? 'lot of ' + product.coinCount : 'sold individually') : 'sold out'}`);
         const photoLabel = card.querySelector('.real-photo-label');
         if (photoLabel) photoLabel.hidden = !badge.hidden;
+        const count = card.querySelector('[data-product-stock]');
+        if (count) count.textContent = `${product.quantityAvailable} available · View coin for details`;
+        const price = card.querySelector('.price-amount');
+        if (price && Number.isSafeInteger(product.priceCents)) price.textContent = window.tpfShop.money(product.priceCents) + ' CAD';
       }
     });
+    updateCollections();
   }
+  function updateCollections() {
+    const groups = window.tpfCollections;
+    const shop = window.tpfShop;
+    if (!groups || !shop) return;
+    const ids = new Set([...cards.filter(card => card.dataset.collectionId).map(card => card.dataset.collectionId), collectionId].filter(Boolean));
+    for (const id of ids) {
+      const collection = groups.get(id);
+      if (!collection) continue;
+      const summary = groups.summarize(collection, productId => shop.product(productId), shop.stockStatus());
+      document.querySelectorAll('[data-collection-price]').forEach(label => {
+        if (label.dataset.collectionPrice === id) label.textContent = summary.label;
+      });
+      const groupCard = cards.find(card => card.dataset.collectionId === id);
+      if (groupCard) {
+        const badge = groupCard.querySelector('.sold-out-badge');
+        badge.hidden = summary.state !== 'sold-out';
+      }
+      if (id === collectionId) {
+        collectionState = summary;
+        const status = $('#collection-status');
+        status.textContent = summary.state === 'checking' ? 'Checking live availability…' :
+          summary.state === 'failed' ? 'We couldn’t confirm availability. Please try again.' :
+          summary.state === 'sold-out' ? 'Sold Out. There are no silver dollars available in this collection right now.' : '';
+        status.hidden = summary.state === 'available';
+        $('[data-refresh-collection]').hidden = summary.state !== 'failed';
+        // Collection artwork is not a Product image or an aggregate offer.
+        const metadata = $('#search-metadata');
+        if (metadata) {
+          const graph = JSON.parse(metadata.textContent);
+          const list = graph['@graph']?.find(item => item['@type'] === 'ItemList');
+          if (list) {
+            list.itemListElement = summary.products.map((product, index) => ({'@type': 'ListItem', position: index + 1,
+              name: product.title, url: 'https://www.toppocketfind.ca/' + product.url}));
+            list.numberOfItems = summary.products.length;
+            metadata.textContent = JSON.stringify(graph);
+          }
+        }
+      }
+    }
+    filterCards();
+  }
+  $('[data-refresh-collection]')?.addEventListener('click', () => window.tpfShop.refreshStock());
+  window.tpfCollections?.ready.then(() => window.tpfShop.ready).then(updateCollections).catch(() => {
+    document.querySelectorAll('[data-collection-price]').forEach(label => { label.textContent = 'Prices unavailable'; });
+    if (collectionId) {
+      $('#collection-status').textContent = 'We couldn’t load this collection. Please refresh the page.';
+      $('#collection-status').hidden = false;
+    }
+  });
   window.tpfShop?.ready.then(updateStockBadges).catch(() => {});
   window.addEventListener('tpf:stock', updateStockBadges);
   window.addEventListener('tpf:cart', updateCartCount);
   updateCartCount();
+  filterCards();
   window.addEventListener('storage', updateCartCount);
   window.addEventListener('pageshow', updateCartCount);
   function showDialog(title, body, trigger, eyebrow = 'COLLECTION PREVIEW') {
