@@ -2,6 +2,10 @@
 Updated 2026-12-11 (Atlantic). Read this before continuing work. This handoff preserves decisions from the product-listing chat; confirm current source and stock before future edits.
 
 
+## Storefront photo-overlay tags removed (2026-12-11)
+- Rick requested removing the circled Presentation Card, Actual Item and Collection Artwork tags because they looked busy. Removed all seven overlay spans from the homepage (five presentation-card labels, one actual-item label, one collection-artwork label). The dedicated collection page had none of these overlays. Existing alt text, artwork caption/footnote, images, sizing, prices, stock and purchase behavior preserved. Sold-out status badges remain functional.
+- HTML-only presentation change plus this handoff; metadata/diff and static preservation checks passed. No CSS/JS/catalog/payment/backend change or deploy required beyond frontend publication. Final live tag-absence readback and manual update recorded privately. Rollback source865de8ae0679ed6059aac8b04b6ec39f58e6d794.
+
 ## Collection-page two-column mobile coin grid (2026-12-11)
 - Rick approved the homepage fix and the large You Choose artwork on the collection page, then requested the coins below use the same two-side-by-side mobile presentation. He explicitly clarified mobile only; PC unchanged. Added phone-only overrides for a two-column grid, compact card typography and 191px contained image frames (165px at <=360px). The top artwork/intro, homepage card layout and desktop rules stay unchanged.
 - CSS cache version mobile3 on homepage and collection page. No product/catalog, photo, price, stock, search, cart, backend or payment changes. Responsive browser verification and final publication recorded in private operating manual.
