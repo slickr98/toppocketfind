@@ -204,3 +204,15 @@ test('refresh updates prices with verified inventory and never restores stock fr
   assert.equal(shop.product(coin.id).quantityAvailable,0);
   assert.equal(shop.get().length,0);
 });
+
+
+test('Olympic silver stamp set is one CAD179.95 sale unit containing three matching pieces', async () => {
+  const product = JSON.parse(fs.readFileSync('api/coins.json')).products.find(p => p.id === 'coin-025');
+  const {shop} = await setup('[]', [product]);
+  assert.equal(product.coinCount, 3); assert.equal(product.serialNumber, '001497');
+  assert.match(product.includes, /complete set of three/i);
+  assert.throws(() => shop.add(product.id, 2));
+  shop.add(product.id, 1);
+  assert.equal(shop.get()[0].priceCents, 17995); assert.equal(shop.get()[0].qty, 1);
+  assert.throws(() => shop.add(product.id, 1));
+});

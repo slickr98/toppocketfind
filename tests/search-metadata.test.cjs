@@ -127,3 +127,14 @@ test('Washington offer omits unknown maker and year and preserves capsule-only i
   assert.match(item.description, /no presentation box included/i);
   assert.match(item.additionalProperty.find(p => p.name === 'Composition').value, /unverified/);
 });
+
+
+test('Olympic stamp set metadata preserves issuer, serial, complete-set price and classification', () => {
+  const p = products.find(p => p.id === 'coin-025');
+  const item = metadataFor(p)['@graph'].find(p => p['@type'] === 'Product');
+  assert.equal(item.category, 'Silver Collectibles'); assert.equal(item.brand.name, 'Canada Post');
+  assert.equal(item.serialNumber, '001497'); assert.equal(item.offers.price, '179.95');
+  assert.equal(item.additionalProperty.find(p => p.name === 'Silver stamp replicas per purchase quantity').value, 3);
+  assert.equal(item.additionalProperty.find(p => p.name === 'Composition').value, '.999 fine silver');
+  assert.match(item.description, /complete set of three/i);
+});

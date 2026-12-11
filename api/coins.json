@@ -1983,6 +1983,154 @@
       "schemaCategory": "Collectible medallions",
       "purchaseUnitLabel": "Medallions",
       "serialNumber": "6461"
+    },
+    {
+      "id": "coin-025",
+      "slug": "1976-montreal-olympics-canada-post-fine-silver-stamp-set",
+      "title": "1976 Montréal Olympics – Canada Post Fine Silver Stamp Set (3-Piece)",
+      "url": "products/1976-montreal-olympics-canada-post-fine-silver-stamp-set.html",
+      "status": "available",
+      "currency": "CAD",
+      "priceCents": 17995,
+      "purchasable": true,
+      "quantityAvailable": 1,
+      "coinCount": 3,
+      "year": 1976,
+      "mint": "Canada Post",
+      "composition": ".999 fine silver",
+      "grade": null,
+      "includes": "One complete set of three 1976 Montréal Olympics fine silver postage stamp replicas, featuring swimming, rowing and sailing, all numbered 001497, with the original blue velvet-lined presentation case. Visible toning, surface scratches and case wear.",
+      "images": [
+        {
+          "src": "assets/product-025/01-open-presentation-case.png",
+          "thumbnail": "assets/product-025/01-open-presentation-case.png",
+          "alt": "Complete three-piece Montréal Olympics silver stamp replica set in its open blue velvet-lined presentation case",
+          "sourceWidth": 621,
+          "sourceHeight": 645,
+          "viewBox": [
+            0,
+            0,
+            621,
+            645
+          ],
+          "transform": "",
+          "kind": "presentation"
+        },
+        {
+          "src": "assets/product-025/02-closed-presentation-case.png",
+          "thumbnail": "assets/product-025/02-closed-presentation-case.png",
+          "alt": "Closed original presentation case showing visible surface marks and wear",
+          "sourceWidth": 628,
+          "sourceHeight": 554,
+          "viewBox": [
+            0,
+            0,
+            628,
+            554
+          ],
+          "transform": "",
+          "kind": "packaging"
+        },
+        {
+          "src": "assets/product-025/03-three-stamp-designs.png",
+          "thumbnail": "assets/product-025/03-three-stamp-designs.png",
+          "alt": "All three silver stamp replica designs: rowing, sailing and swimming",
+          "sourceWidth": 1067,
+          "sourceHeight": 716,
+          "viewBox": [
+            0,
+            0,
+            716,
+            1067
+          ],
+          "transform": "translate(716 0) rotate(90)",
+          "kind": "lot-photo"
+        },
+        {
+          "src": "assets/product-025/04-three-matching-reverses.png",
+          "thumbnail": "assets/product-025/04-three-matching-reverses.png",
+          "alt": "Three reverses showing Canada Post, fine-silver and weight markings, and matching serial numbers 001497",
+          "sourceWidth": 1098,
+          "sourceHeight": 656,
+          "viewBox": [
+            0,
+            0,
+            656,
+            1098
+          ],
+          "transform": "translate(656 0) rotate(90)",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-025/05-rowing-stamp-replica.png",
+          "thumbnail": "assets/product-025/05-rowing-stamp-replica.png",
+          "alt": "Rowing silver stamp replica with 10+5 denomination, showing toning and surface scratches",
+          "sourceWidth": 629,
+          "sourceHeight": 719,
+          "viewBox": [
+            0,
+            0,
+            719,
+            629
+          ],
+          "transform": "translate(719 0) rotate(90)",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-025/06-sailing-stamp-replica.png",
+          "thumbnail": "assets/product-025/06-sailing-stamp-replica.png",
+          "alt": "Sailing silver stamp replica with 15+5 denomination, showing toning and surface scratches",
+          "sourceWidth": 589,
+          "sourceHeight": 691,
+          "viewBox": [
+            0,
+            0,
+            691,
+            589
+          ],
+          "transform": "translate(691 0) rotate(90)",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-025/07-swimming-stamp-replica.png",
+          "thumbnail": "assets/product-025/07-swimming-stamp-replica.png",
+          "alt": "Swimming silver stamp replica with 8+2 denomination, showing toning and surface scratches",
+          "sourceWidth": 629,
+          "sourceHeight": 729,
+          "viewBox": [
+            0,
+            0,
+            729,
+            629
+          ],
+          "transform": "translate(729 0) rotate(90)",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-025/08-silver-weight-serial-detail.png",
+          "thumbnail": "assets/product-025/08-silver-weight-serial-detail.png",
+          "alt": "Reverse close-up showing .999 fine silver, 15.55 g and serial number 001497",
+          "sourceWidth": 628,
+          "sourceHeight": 739,
+          "viewBox": [
+            0,
+            0,
+            739,
+            628
+          ],
+          "transform": "translate(739 0) rotate(90)",
+          "kind": "coin-detail"
+        }
+      ],
+      "coverImage": 0,
+      "shippingIncluded": true,
+      "shippingCountries": [
+        "CA"
+      ],
+      "itemType": "Fine silver stamp replica set",
+      "schemaCategory": "Silver Collectibles",
+      "purchaseUnitLabel": "Silver stamp replicas",
+      "serialNumber": "001497"
     }
   ]
 }

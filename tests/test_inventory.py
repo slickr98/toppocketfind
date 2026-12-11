@@ -310,6 +310,31 @@ class CheckoutTests(unittest.TestCase):
         self.assertEqual(self.client.post('/create-checkout-session', json={
             'items': [{'id': product_id, 'qty': 1}]}).status_code, 409)
 
+    def test_olympic_stamp_set_sells_as_one_complete_three_piece_set(self):
+        product_id = 'coin-025'
+        self.assertEqual(backend.CATALOG[product_id]['coinCount'], 3)
+        self.assertEqual(backend.CATALOG[product_id]['serialNumber'], '001497')
+        before = self.new_store().quantities()
+        self.assertEqual(before[product_id], 1)
+        self.assertEqual(self.client.post('/create-checkout-session', json={
+            'items': [{'id': product_id, 'qty': 2}]}).status_code, 400)
+        self.create_mock.assert_not_called()
+        response = self.client.post('/create-checkout-session', json={
+            'items': [{'id': product_id, 'qty': 1, 'priceCents': 1} ]})
+        self.assertEqual(response.status_code, 200)
+        params = self.create_mock.call_args.kwargs
+        self.assertEqual(params['line_items'][0]['price_data']['unit_amount'], 17995)
+        self.assertEqual(params['line_items'][0]['quantity'], 1)
+        self.assertEqual(params['shipping_address_collection']['allowed_countries'], ['CA'])
+        self.assertEqual(params['shipping_options'][0]['shipping_rate_data']['fixed_amount']['amount'], 0)
+        self.assertEqual(self.sessions['cs_test_1']['amount_total'], 17995)
+        after = self.new_store().quantities()
+        self.assertEqual(after[product_id], 0)
+        self.assertEqual({k:v for k,v in before.items() if k != product_id},
+                         {k:v for k,v in after.items() if k != product_id})
+        self.assertEqual(self.client.post('/create-checkout-session', json={
+            'items': [{'id': product_id, 'qty': 1}]}).status_code, 409)
+
     def test_competing_buyers_cannot_oversell(self):
         self.assertEqual(self.checkout(2).status_code, 200)
         self.assertEqual(self.checkout(2).status_code, 409)
