@@ -2,6 +2,10 @@
 Updated 2026-12-11 (Atlantic). Read this before continuing work. This handoff preserves decisions from the product-listing chat; confirm current source and stock before future edits.
 
 
+## Collection-page two-column mobile coin grid (2026-12-11)
+- Rick approved the homepage fix and the large You Choose artwork on the collection page, then requested the coins below use the same two-side-by-side mobile presentation. He explicitly clarified mobile only; PC unchanged. Added phone-only overrides for a two-column grid, compact card typography and 191px contained image frames (165px at <=360px). The top artwork/intro, homepage card layout and desktop rules stay unchanged.
+- CSS cache version mobile3 on homepage and collection page. No product/catalog, photo, price, stock, search, cart, backend or payment changes. Responsive browser verification and final publication recorded in private operating manual.
+
 ## Mobile collection-card sizing correction (2026-12-11)
 - Rick reported the homepage You Choose card was oversized on mobile while desktop looked good. Removed the mobile full-row span and enlarged featured-card type. It now occupies one normal grid column, with compact text and the same mobile image-frame height as adjacent cards (191px, 165px at <=360px). Artwork stays contained and uncropped. Desktop rules and dedicated collection-page layout unchanged.
 - Bumped collections.css cache version on homepage/collection page. No product, price, stock, search, cart, backend or payment changes. Existing Git commit 2cfb3e9c5d55368b90126adaa2ac334e6a86f91f is rollback source; final responsive verification/publication recorded in operating manual.
