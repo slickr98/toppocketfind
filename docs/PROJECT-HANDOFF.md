@@ -1,4 +1,8 @@
 # Top Pocket Find — project handoff
+
+## 2026-12-15 — Newfoundland Church Lads’ Brigade medal
+
+Rick authorized immediate publication of standalone Historical Collectibles coin-026 at CAD89.95, quantity1, shipping included within Canada. Medal commemorates CLB75th anniversary1892–1967 and Canadian Centennial1867–1967; dark green ribbon and pin included; bronze/brass unverified. Natural patina and visible wear disclosed. Internal eBay reference excluded; no military-decoration, issuance-criteria or production-count claim. All four supplied actual-item WebPs retained byte-for-byte. First two displayed upright using SVG wrappers containing original pixels, rotated135 degrees counterclockwise with background-only framing; first is cover on homepage, product, cart and metadata. Two close-ups remain unchanged. No AI retouching. Prior25 products, quantities and collection membership preserved. Parent/rollback d053df2d28ff97056b13b8bd557ae5ad89775b75; remote backup/newfoundland-medal-20261215. New catalog lies outside Render server root; refresh once after publication to load authoritative8995-cent price and seed only new stock1. Verify deployment, public assets, cart cap/total/freeCAshipping, and stock preservation; record actual outcome in private operating manual.
 Updated 2026-12-11 (Atlantic). Read this before continuing work. This handoff preserves decisions from the product-listing chat; confirm current source and stock before future edits.
 
 

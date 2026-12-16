@@ -216,3 +216,13 @@ test('Olympic silver stamp set is one CAD179.95 sale unit containing three match
   assert.equal(shop.get()[0].priceCents, 17995); assert.equal(shop.get()[0].qty, 1);
   assert.throws(() => shop.add(product.id, 1));
 });
+
+
+test('Newfoundland medal cart uses CAD89.95 and enforces one medal with ribbon and pin', async () => {
+  const product = JSON.parse(fs.readFileSync('api/coins.json')).products.find(p => p.id === 'coin-026');
+  const {shop} = await setup('[]', [product]);
+  assert.throws(() => shop.add(product.id, 2));
+  shop.add(product.id, 1);
+  assert.equal(shop.get()[0].priceCents, 8995); assert.equal(shop.get()[0].qty, 1);
+  assert.throws(() => shop.add(product.id, 1));
+});

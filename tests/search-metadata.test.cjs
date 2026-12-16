@@ -138,3 +138,13 @@ test('Olympic stamp set metadata preserves issuer, serial, complete-set price an
   assert.equal(item.additionalProperty.find(p => p.name === 'Composition').value, '.999 fine silver');
   assert.match(item.description, /complete set of three/i);
 });
+
+
+test('Newfoundland medal metadata retains unverified metal and historical classification', () => {
+  const p = products.find(p => p.id === 'coin-026');
+  const item = metadataFor(p)['@graph'].find(p => p['@type'] === 'Product');
+  assert.equal(item.category, 'Historical Collectibles'); assert.equal(item.offers.price, '89.95');
+  assert.match(item.additionalProperty.find(p => p.name === 'Composition').value, /unverified/);
+  assert.match(item.description, /dark green ribbon and metal pin/);
+  assert.equal(item.brand, undefined); assert.equal(item.serialNumber, undefined);
+});

@@ -2131,6 +2131,92 @@
       "schemaCategory": "Silver Collectibles",
       "purchaseUnitLabel": "Silver stamp replicas",
       "serialNumber": "001497"
+    },
+    {
+      "id": "coin-026",
+      "slug": "1967-newfoundland-church-lads-brigade-centennial-medal",
+      "title": "1967 Newfoundland Church Lads’ Brigade – 75th Anniversary & Canadian Centennial Medal",
+      "url": "products/1967-newfoundland-church-lads-brigade-centennial-medal.html",
+      "status": "available",
+      "currency": "CAD",
+      "priceCents": 8995,
+      "purchasable": true,
+      "quantityAvailable": 1,
+      "coinCount": 1,
+      "year": 1967,
+      "composition": "Bronze or brass (unverified)",
+      "grade": null,
+      "includes": "One 1967 Newfoundland Church Lads’ Brigade 75th Anniversary and Canadian Centennial commemorative medal with dark green ribbon and metal pin attachment. Natural patina and visible surface wear.",
+      "images": [
+        {
+          "src": "assets/product-026/01-emblem-full-ribbon-upright.svg",
+          "thumbnail": "assets/product-026/01-emblem-full-ribbon-upright.svg",
+          "alt": "Church Lads’ Brigade medal with its full dark green ribbon, showing the Newfoundland 1892–1967 emblem side",
+          "sourceWidth": 500,
+          "sourceHeight": 1080,
+          "viewBox": [
+            0,
+            0,
+            500,
+            1080
+          ],
+          "transform": "",
+          "kind": "actual-item"
+        },
+        {
+          "src": "assets/product-026/02-centennial-ribbon-pin-upright.svg",
+          "thumbnail": "assets/product-026/02-centennial-ribbon-pin-upright.svg",
+          "alt": "Canadian Centennial 1867–1967 side with full green ribbon and metal pin attachment",
+          "sourceWidth": 500,
+          "sourceHeight": 1080,
+          "viewBox": [
+            0,
+            0,
+            500,
+            1080
+          ],
+          "transform": "",
+          "kind": "actual-item"
+        },
+        {
+          "src": "assets/product-026/03-emblem-close-up.webp",
+          "thumbnail": "assets/product-026/03-emblem-close-up.webp",
+          "alt": "Close-up of the Newfoundland Church Lads’ Brigade emblem and 1892–1967 inscription, showing natural patina and wear",
+          "sourceWidth": 604,
+          "sourceHeight": 705,
+          "viewBox": [
+            0,
+            0,
+            604,
+            705
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-026/04-centennial-close-up.webp",
+          "thumbnail": "assets/product-026/04-centennial-close-up.webp",
+          "alt": "Close-up of the Canadian Centennial maple leaf and 1867–1967 inscription, showing natural patina and wear",
+          "sourceWidth": 591,
+          "sourceHeight": 692,
+          "viewBox": [
+            0,
+            0,
+            591,
+            692
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        }
+      ],
+      "coverImage": 0,
+      "shippingIncluded": true,
+      "shippingCountries": [
+        "CA"
+      ],
+      "itemType": "Commemorative medal",
+      "schemaCategory": "Historical Collectibles",
+      "purchaseUnitLabel": "Medals"
     }
   ]
 }
