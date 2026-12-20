@@ -59,6 +59,44 @@
     thumbs.forEach((button,i) => button.setAttribute('aria-pressed', String(i === selected)));
   }
   thumbs.forEach((thumb,i) => thumb.addEventListener('click', () => selectPhoto(i)));
+  function enablePhotoSwipe(surface) {
+    if (!surface || thumbs.length < 2) return;
+    let gesture = null;
+    let ignoreClicksUntil = 0;
+    surface.addEventListener('touchstart', event => {
+      ignoreClicksUntil = 0;
+      const touch = event.touches.length === 1 ? event.touches[0] : null;
+      gesture = touch ? {id: touch.identifier, x: touch.clientX, y: touch.clientY, time: event.timeStamp} : null;
+    }, {passive: true});
+    surface.addEventListener('touchmove', event => {
+      if (!gesture) return;
+      const touch = event.touches.length === 1 && [...event.touches].find(touch => touch.identifier === gesture.id);
+      if (!touch || (Math.abs(touch.clientY - gesture.y) > 12 &&
+          Math.abs(touch.clientY - gesture.y) > Math.abs(touch.clientX - gesture.x))) gesture = null;
+    }, {passive: true});
+    surface.addEventListener('touchend', event => {
+      const start = gesture;
+      gesture = null;
+      if (!start || event.touches.length) return;
+      const touch = [...event.changedTouches].find(touch => touch.identifier === start.id);
+      if (!touch) return;
+      const dx = touch.clientX - start.x;
+      const dy = touch.clientY - start.y;
+      if (event.timeStamp - start.time > 1000 || Math.abs(dx) < 44 || Math.abs(dx) < Math.abs(dy) * 1.4) return;
+      selectPhoto(selected + (dx < 0 ? 1 : -1));
+      // A swipe must not also activate the photo's tap-to-enlarge action.
+      ignoreClicksUntil = Date.now() + 500;
+    }, {passive: true});
+    surface.addEventListener('touchcancel', () => { gesture = null; }, {passive: true});
+    surface.addEventListener('click', event => {
+      if (event.detail === 0 || Date.now() >= ignoreClicksUntil) return;
+      ignoreClicksUntil = 0;
+      event.preventDefault();
+      event.stopImmediatePropagation();
+    }, true);
+  }
+  enablePhotoSwipe($('#open-photo'));
+  enablePhotoSwipe($('#lightbox-photo'));
   $('#open-photo')?.addEventListener('click', () => lightbox.showModal());
   $('#close-photo')?.addEventListener('click', () => lightbox.close());
   $('#previous-photo')?.addEventListener('click', () => selectPhoto(selected - 1));

@@ -30,3 +30,6 @@
 .product-card .coin-photo-placeholder .placeholder-year{font:70px/1 var(--serif)}
 .product-card .coin-photo-placeholder p{font:20px/1.4 var(--serif)}
 @media(max-width:560px){.gallery .coin-photo-placeholder{min-height:320px}.product-card .coin-photo-placeholder .placeholder-year{font-size:52px}.product-card .coin-photo-placeholder p{font-size:16px}}
+
+/* Keep scrolling and pinch zoom native; horizontal gestures change photos. */
+.main-photo-button,#lightbox-photo{touch-action:pan-y pinch-zoom}
