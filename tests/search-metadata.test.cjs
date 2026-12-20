@@ -148,3 +148,13 @@ test('Newfoundland medal metadata retains unverified metal and historical classi
   assert.match(item.description, /dark green ribbon and metal pin/);
   assert.equal(item.brand, undefined); assert.equal(item.serialNumber, undefined);
 });
+
+
+test('PEI presentation set metadata describes six coins plus medallion and excludes stand', () => {
+ const p = products.find(p => p.id === 'coin-027');
+ const item = metadataFor(p)['@graph'].find(p => p['@type'] === 'Product');
+ assert.equal(item.category,'Coin Sets'); assert.equal(item.offers.price,'29.95');
+ assert.equal(item.additionalProperty.find(p => p.name === 'Coins and medallions per purchase quantity').value,7);
+ assert.match(item.description,/Display stand not included/);
+ assert.equal(item.brand,undefined); assert.equal(item.serialNumber,undefined);
+});

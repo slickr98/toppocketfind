@@ -2217,6 +2217,151 @@
       "itemType": "Commemorative medal",
       "schemaCategory": "Historical Collectibles",
       "purchaseUnitLabel": "Medals"
+    },
+    {
+      "id": "coin-027",
+      "slug": "1985-pei-mutual-fire-insurance-centennial-coin-set",
+      "title": "1985 P.E.I. Mutual Fire Insurance – Centennial Coin Set",
+      "url": "products/1985-pei-mutual-fire-insurance-centennial-coin-set.html",
+      "status": "available",
+      "currency": "CAD",
+      "priceCents": 2995,
+      "purchasable": true,
+      "quantityAvailable": 1,
+      "coinCount": 7,
+      "year": 1985,
+      "grade": null,
+      "includes": "One complete P.E.I. Mutual Fire Insurance centennial presentation set: six 1985 Canadian coins (1 cent, 5 cents, 10 cents, 25 cents, 50 cents and $1) plus the 1885–1985 centennial medallion in the branded presentation sleeve. Display stand not included. Visible toning, surface marks and sleeve wear.",
+      "images": [
+        {
+          "src": "assets/product-027/01-centennial-sleeve-cover.webp",
+          "thumbnail": "assets/product-027/01-centennial-sleeve-cover.webp",
+          "alt": "P.E.I. Mutual Fire Insurance 1885–1985 centennial presentation sleeve, photographed on a display stand; stand not included",
+          "sourceWidth": 515,
+          "sourceHeight": 574,
+          "viewBox": [
+            0,
+            0,
+            515,
+            574
+          ],
+          "transform": "",
+          "kind": "lot-photo"
+        },
+        {
+          "src": "assets/product-027/02-centennial-gift-panel.webp",
+          "thumbnail": "assets/product-027/02-centennial-gift-panel.webp",
+          "alt": "Blue centennial gift panel with the Your Own Company medallion and Islanders Serving Islanders wording",
+          "sourceWidth": 566,
+          "sourceHeight": 541,
+          "viewBox": [
+            0,
+            0,
+            566,
+            541
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-027/03-six-coin-designs.webp",
+          "thumbnail": "assets/product-027/03-six-coin-designs.webp",
+          "alt": "Full view of the six 1985 Canadian coins through the blue presentation sleeve",
+          "sourceWidth": 560,
+          "sourceHeight": 472,
+          "viewBox": [
+            0,
+            0,
+            560,
+            472
+          ],
+          "transform": "",
+          "kind": "lot-photo"
+        },
+        {
+          "src": "assets/product-027/04-six-coin-portraits-upright.svg",
+          "thumbnail": "assets/product-027/04-six-coin-portraits-upright.svg",
+          "alt": "Queen Elizabeth II portrait sides of the six Canadian coins through the brown presentation sleeve",
+          "sourceWidth": 597,
+          "sourceHeight": 490,
+          "viewBox": [
+            0,
+            0,
+            597,
+            490
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-027/05-your-own-company-medallion.webp",
+          "thumbnail": "assets/product-027/05-your-own-company-medallion.webp",
+          "alt": "Close-up of the Your Own Company medallion with heritage scenes and 1885–1985 dates",
+          "sourceWidth": 521,
+          "sourceHeight": 528,
+          "viewBox": [
+            0,
+            0,
+            521,
+            528
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-027/06-pei-island-medallion.webp",
+          "thumbnail": "assets/product-027/06-pei-island-medallion.webp",
+          "alt": "Close-up of the P.E.I. Mutual Fire Insurance Company medallion with Prince Edward Island design",
+          "sourceWidth": 511,
+          "sourceHeight": 487,
+          "viewBox": [
+            0,
+            0,
+            511,
+            487
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-027/07-dollar-quarter-nickel-detail.webp",
+          "thumbnail": "assets/product-027/07-dollar-quarter-nickel-detail.webp",
+          "alt": "Close-up of the 1985 dollar, 25-cent and 5-cent coins with part of the cent visible",
+          "sourceWidth": 615,
+          "sourceHeight": 675,
+          "viewBox": [
+            0,
+            0,
+            615,
+            675
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-027/08-dime-cent-half-dollar-detail.webp",
+          "thumbnail": "assets/product-027/08-dime-cent-half-dollar-detail.webp",
+          "alt": "Close-up of the 1985 10-cent, 1-cent and 50-cent coins",
+          "sourceWidth": 527,
+          "sourceHeight": 700,
+          "viewBox": [
+            0,
+            0,
+            527,
+            700
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        }
+      ],
+      "coverImage": 0,
+      "shippingIncluded": true,
+      "shippingCountries": [
+        "CA"
+      ],
+      "itemType": "Centennial coin and medallion presentation set",
+      "schemaCategory": "Coin Sets",
+      "purchaseUnitLabel": "Coins and medallions"
     }
   ]
 }

@@ -226,3 +226,13 @@ test('Newfoundland medal cart uses CAD89.95 and enforces one medal with ribbon a
   assert.equal(shop.get()[0].priceCents, 8995); assert.equal(shop.get()[0].qty, 1);
   assert.throws(() => shop.add(product.id, 1));
 });
+
+
+test('PEI centennial set sells seven pieces as one CAD29.95 purchase with a one-set cap', async () => {
+ const p = JSON.parse(fs.readFileSync('api/coins.json')).products.find(p => p.id === 'coin-027');
+ const {shop} = await setup('[]', [p]);
+ assert.equal(p.coinCount,7); assert.match(p.includes,/six 1985 Canadian coins/i);
+ assert.throws(() => shop.add(p.id,2)); shop.add(p.id,1);
+ assert.equal(shop.get()[0].priceCents,2995); assert.equal(shop.get()[0].qty,1);
+ assert.throws(() => shop.add(p.id,1));
+});
