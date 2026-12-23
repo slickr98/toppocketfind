@@ -236,3 +236,15 @@ test('PEI centennial set sells seven pieces as one CAD29.95 purchase with a one-
  assert.equal(shop.get()[0].priceCents,2995); assert.equal(shop.get()[0].qty,1);
  assert.throws(() => shop.add(p.id,1));
 });
+
+
+test('Montgomery trade dollars sell individually at CAD32.50 with a three-coin cap', async () => {
+ const p = JSON.parse(fs.readFileSync('api/coins.json')).products.find(p => p.id === 'coin-028');
+ const {shop} = await setup('[]', [p]);
+ assert.equal(p.coinCount,1); assert.match(p.includes,/original presentation case and historical information card/);
+ assert.throws(() => shop.add(p.id,4));
+ shop.add(p.id,1); shop.add(p.id,1); shop.add(p.id,1);
+ assert.equal(shop.get()[0].qty,3); assert.equal(shop.get()[0].priceCents,3250);
+ assert.equal(shop.get()[0].qty*shop.get()[0].priceCents,9750);
+ assert.throws(() => shop.add(p.id,1));
+});

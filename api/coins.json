@@ -2362,6 +2362,93 @@
       "itemType": "Centennial coin and medallion presentation set",
       "schemaCategory": "Coin Sets",
       "purchaseUnitLabel": "Coins and medallions"
+    },
+    {
+      "id": "coin-028",
+      "slug": "1992-lucy-maud-montgomery-summerside-trade-dollar",
+      "title": "1992 Lucy Maud Montgomery – Summerside Commemorative Trade Dollar",
+      "url": "products/1992-lucy-maud-montgomery-summerside-trade-dollar.html",
+      "status": "available",
+      "currency": "CAD",
+      "priceCents": 3250,
+      "purchasable": true,
+      "quantityAvailable": 3,
+      "coinCount": 1,
+      "year": 1992,
+      "grade": null,
+      "includes": "One 1992 Lucy Maud Montgomery commemorative trade dollar issued by the Greater Summerside Chamber of Commerce, with its original presentation case and historical information card. Sold individually. Visible surface marks and toning; no third-party grade assigned.",
+      "images": [
+        {
+          "src": "assets/product-028/01-presentation-artwork.webp",
+          "thumbnail": "assets/product-028/01-presentation-artwork.webp",
+          "alt": "Original Lucy Maud Montgomery Dollar presentation card artwork, showing Montgomery and Lower Bedeque School",
+          "sourceWidth": 610,
+          "sourceHeight": 622,
+          "viewBox": [
+            0,
+            0,
+            610,
+            622
+          ],
+          "transform": "",
+          "kind": "presentation"
+        },
+        {
+          "src": "assets/product-028/02-historical-information-card.webp",
+          "thumbnail": "assets/product-028/02-historical-information-card.webp",
+          "alt": "Historical information card describing the 1992 Summerside Lucy Maud Montgomery commemorative trade dollar",
+          "sourceWidth": 596,
+          "sourceHeight": 614,
+          "viewBox": [
+            0,
+            0,
+            596,
+            614
+          ],
+          "transform": "",
+          "kind": "packaging"
+        },
+        {
+          "src": "assets/product-028/03-montgomery-school-coin.webp",
+          "thumbnail": "assets/product-028/03-montgomery-school-coin.webp",
+          "alt": "Lucy Maud Montgomery and Lower Bedeque School on the portrait side of the commemorative trade dollar",
+          "sourceWidth": 488,
+          "sourceHeight": 487,
+          "viewBox": [
+            0,
+            0,
+            488,
+            487
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        },
+        {
+          "src": "assets/product-028/04-summerside-reverse.webp",
+          "thumbnail": "assets/product-028/04-summerside-reverse.webp",
+          "alt": "Greater Summerside Chamber of Commerce reverse, dated 1992, with original one-dollar value and expired September 8, 1992 redemption",
+          "sourceWidth": 484,
+          "sourceHeight": 497,
+          "viewBox": [
+            0,
+            0,
+            484,
+            497
+          ],
+          "transform": "",
+          "kind": "coin-detail"
+        }
+      ],
+      "coverImage": 0,
+      "shippingIncluded": true,
+      "shippingCountries": [
+        "CA"
+      ],
+      "itemType": "Commemorative trade dollar",
+      "schemaCategory": "Historical Collectibles",
+      "purchaseUnitLabel": "Trade dollars",
+      "mint": "Sherritt Mint",
+      "composition": "Nickel-bonded steel"
     }
   ]
 }

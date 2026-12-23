@@ -190,5 +190,12 @@
     <image:image><image:loc>https://www.toppocketfind.ca/assets/product-027/07-dollar-quarter-nickel-detail.webp</image:loc></image:image>
     <image:image><image:loc>https://www.toppocketfind.ca/assets/product-027/08-dime-cent-half-dollar-detail.webp</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://www.toppocketfind.ca/products/1992-lucy-maud-montgomery-summerside-trade-dollar.html</loc>
+    <image:image><image:loc>https://www.toppocketfind.ca/assets/product-028/01-presentation-artwork.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.toppocketfind.ca/assets/product-028/02-historical-information-card.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.toppocketfind.ca/assets/product-028/03-montgomery-school-coin.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.toppocketfind.ca/assets/product-028/04-summerside-reverse.webp</image:loc></image:image>
+  </url>
   <url><loc>https://www.toppocketfind.ca/collections/canadian-silver-dollars-case-and-sleeve.html</loc></url>
 </urlset>

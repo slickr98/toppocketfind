@@ -158,3 +158,17 @@ test('PEI presentation set metadata describes six coins plus medallion and exclu
  assert.match(item.description,/Display stand not included/);
  assert.equal(item.brand,undefined); assert.equal(item.serialNumber,undefined);
 });
+
+
+test('Montgomery metadata uses actual coin photos and preserves individual trade-dollar classification', () => {
+ const p = products.find(p => p.id === 'coin-028');
+ const item = metadataFor(p)['@graph'].find(p => p['@type'] === 'Product');
+ assert.equal(item.category,'Historical Collectibles'); assert.equal(item.offers.price,'32.50');
+ assert.equal(item.brand.name,'Sherritt Mint'); assert.equal(item.serialNumber,undefined);
+ assert.equal(item.additionalProperty.find(p => p.name === 'Trade dollars per purchase quantity').value,1);
+ assert.equal(item.additionalProperty.find(p => p.name === 'Composition').value,'Nickel-bonded steel');
+ assert.match(item.description,/original presentation case and historical information card/);
+ assert.equal(item.image.length,2);
+ assert.ok(item.image[0].contentUrl.endsWith('03-montgomery-school-coin.webp'));
+ assert.ok(item.image.every(im => !/presentation-artwork|information-card/.test(im.contentUrl)));
+});
